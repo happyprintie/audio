@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Prevent search engines from indexing this private buyer companion link -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Chapter 8: Actions (&#x52A8;&#x4F5C;) &bull; Parent Audio Poster</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Child-Friendly Fonts + Authentic Kai-Style Chinese Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+
+    <style>
+        :root {
+            --bg-cream: #FDFBF7;
+            --sage: #73A580;
+            --sage-deep: #52826B;
+            --sage-light: #EBF4EE;
+            --coral: #E07A5F;
+            --coral-deep: #C86449;
+            --coral-light: #FDF0EC;
+            --mustard: #F2CC8F;
+            --mustard-light: #FEF8EC;
+            --navy: #3D405B;
+            --slate: #6D718C;
+            --border-soft: #E6DFD3;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #EFEAE1;
+            color: var(--navy);
+            font-family: 'Nunito', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-display {
+            font-family: 'Fredoka', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+        }
+
+        .kai-font {
+            font-family: 'LXGW WenKai', 'KaiTi', 'STKaiti', 'BiauKai', 'Noto Sans SC', 'Noto Sans TC', serif;
+        }
+
+        /* Poster Frame Styling */
+        .poster-sheet {
+            background-color: var(--bg-cream);
+            background-image:
+                radial-gradient(circle at 0% 0%, rgba(115, 165, 128, 0.14) 0%, transparent 38%),
+                radial-gradient(circle at 100% 12%, rgba(224, 122, 95, 0.12) 0%, transparent 35%),
+                radial-gradient(circle at 50% 100%, rgba(242, 204, 143, 0.16) 0%, transparent 45%);
+        }
+
+        /* Active Playing Card State */
+        .vocab-card {
+            transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .vocab-card:active {
+            transform: scale(0.985);
+        }
+        .vocab-card.is-playing {
+            border-color: var(--coral) !important;
+            background-color: var(--coral-light) !important;
+            box-shadow: 0 8px 20px rgba(224, 122, 95, 0.16);
+        }
+
+        /* Equalizer Soundwave Animation */
+        @keyframes eqBar {
+            0%, 100% { height: 6px; }
+            50% { height: 18px; }
+        }
+        .eq-bar {
+            width: 3px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: currentColor;
+        }
+        .is-playing .eq-bar:nth-child(1) { animation: eqBar 0.55s infinite ease-in-out 0.0s; }
+        .is-playing .eq-bar:nth-child(2) { animation: eqBar 0.55s infinite ease-in-out 0.18s; }
+        .is-playing .eq-bar:nth-child(3) { animation: eqBar 0.55s infinite ease-in-out 0.35s; }
+    </style>
+</head>
+<body class="min-h-screen py-0 sm:py-6 px-0 sm:px-4 flex justify-center">
+
+    <!-- Main Mobile Poster Container -->
+    <div class="poster-sheet w-full max-w-[480px] min-h-screen sm:min-h-0 sm:rounded-[36px] sm:border-4 sm:border-white sm:shadow-2xl overflow-hidden flex flex-col justify-between relative">
+
+        <!-- Decorative Inner Frame (Desktop/Tablet) -->
+        <div class="hidden sm:block absolute inset-3 border-2 border-[#73A580]/25 rounded-[26px] pointer-events-none"></div>
+
+        <!-- TOP STICKY POSTER HEADER -->
+        <header class="sticky top-0 z-30 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#E6DFD3] px-4 pt-4 pb-3">
+            <!-- Top Pill & Chapter Tag -->
+            <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF4EE] border border-[#73A580]/40 text-[#52826B] text-[11px] font-extrabold tracking-wide uppercase">
+                    &#x1F33F; Screen-Free for Kids
+                </span>
+                <span class="text-[11px] font-extrabold text-[#6D718C] bg-white px-2.5 py-0.5 rounded-full border border-[#E6DFD3]">
+                    Chapter 8 &bull; Audio Poster
+                </span>
+            </div>
+
+            <!-- Poster Main Title -->
+            <div class="mt-2 text-center">
+                <h1 class="font-display text-[26px] sm:text-[28px] font-bold text-[#3D405B] leading-tight">
+                    Actions <span id="poster-title-zh" class="kai-font text-[#E07A5F]">(&#x52A8;&#x4F5C;)</span>
+                </h1>
+                <p class="text-xs font-bold text-[#6D718C] mt-0.5">
+                    Tap any word below to hear Mandarin pronunciation
+                </p>
+            </div>
+
+            <!-- Interactive Controls Bar -->
+            <div class="flex items-center justify-between gap-1.5 mt-3">
+                <!-- Simplified / Traditional Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-simp" onclick="setScript('simp')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer">
+                        &#x7B80;&#x4F53;&#x4E2D;&#x6587;
+                    </button>
+                    <button type="button" id="btn-trad" onclick="setScript('trad')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x7E41;&#x9AD4;&#x4E2D;&#x6587;
+                    </button>
+                </div>
+
+                <!-- Normal / Slow Speed Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-normal" onclick="setSpeed(0.92)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer">
+                        &#x1F407; Normal
+                    </button>
+                    <button type="button" id="btn-slow" onclick="setSpeed(0.58)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x1F422; Slow
+                    </button>
+                </div>
+
+                <!-- Play All Words Button -->
+                <button type="button" id="btn-play-all" onclick="togglePlayAll()"
+                    class="py-2 px-3 rounded-xl text-[11px] font-black bg-[#E07A5F] hover:bg-[#C86449] text-white shadow-xs transition cursor-pointer shrink-0">
+                    &#x25B6;&#xFE0F; Play All
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN POSTER BODY -->
+        <main class="px-4 pt-3.5 pb-6 space-y-3 relative z-10">
+
+            <!-- In-App Browser Tip (Shown automatically in WeChat / Instagram / TikTok) -->
+            <div id="inapp-tip" class="hidden bg-[#FEF8EC] border-2 border-[#F2CC8F] rounded-2xl p-3 text-xs font-bold text-[#6E4E1B] leading-snug">
+                &#x1F4A1; <strong>No sound?</strong> Tap <strong>"&bull;&bull;&bull;"</strong> at the top-right and choose <strong>"Open in Safari / Chrome"</strong> so audio plays clearly!
+            </div>
+
+            <!-- Illustrated Audio Cards List -->
+            <div id="poster-cards-container" class="space-y-2.5"></div>
+
+            <!-- Compact 3-Step Parent Play Tip -->
+            <section class="mt-4 bg-white/90 border-2 border-dashed border-[#73A580]/55 rounded-2xl p-3.5 space-y-1.5">
+                <div class="text-xs font-black uppercase tracking-wider text-[#52826B] flex items-center gap-1.5">
+                    <span>&#x1F3B2;</span>
+                    <span>Quick Screen-Free Play Ideas</span>
+                </div>
+                <p class="text-xs font-bold text-[#3D405B] leading-relaxed">
+                    <strong>1. Tap &amp; Do:</strong> Tap a word, say it together, then do the action!<br>
+                    <strong>2. Show &amp; Do:</strong> Show a flashcard. Your child acts it out, then swap and you act!<br>
+                    <strong>3. Tracing Tip:</strong> On Pages 10&ndash;23, start at the <strong>orange dot</strong> and follow the arrow!
+                </p>
+            </section>
+
+        </main>
+
+        <!-- POSTER FOOTER -->
+        <footer class="px-4 py-4 border-t border-[#E6DFD3] bg-white/70 text-center space-y-1 relative z-10">
+            <div class="text-xs font-extrabold text-[#3D405B]">
+                Mandarin Toddler Series &bull; Chapter 8: Actions
+            </div>
+            <div class="text-[10.5px] font-bold text-[#6D718C]">
+                &copy; Happy Printie &bull; Personal Use Only &bull; Screen-Free Learning
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Set to true after adding your own recordings as audio/<id>.mp3 (e.g. audio/one.mp3)
+        const USE_RECORDINGS = true;
+
+        // 11 Actions (same order as the PDF)
+        const BODY_ITEMS = [
+            { num: '01', id: 'laugh', simp: '笑', trad: '笑', pinyin: 'xiào', en: 'Laugh', tint: '#FEF8EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><path d="M78,310 L80,208 Q84,168 120,168 L180,168 Q216,168 220,208 L222,310 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M78,310 L80,208 Q84,168 120,168 L180,168 Q216,168 220,208 L222,310 Z" fill="#8CC09A"/><g transform="translate(150,112) scale(1.22)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31,11 Q-22,-1 -13,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><path d="M13,11 Q22,-1 31,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-13,26 Q0,27 13,26 Q12,48 0,48 Q-12,48 -13,26 Z" fill="#C9544D" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/><path d="M-7,44 Q0,36 7,44 Q0,47.5 -7,44 Z" fill="#F29B9B"/></g><path d="M40.0,47.0 L43.4,55.3 L52.4,56.0 L45.6,61.8 L47.6,70.5 L40.0,65.8 L32.4,70.5 L34.4,61.8 L27.6,56.0 L36.6,55.3 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/><path d="M262.0,59.0 L264.9,66.0 L272.5,66.6 L266.7,71.5 L268.5,78.9 L262.0,75.0 L255.5,78.9 L257.3,71.5 L251.5,66.6 L259.1,66.0 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/><path d="M264.0,142.0 L266.1,147.1 L271.6,147.5 L267.4,151.1 L268.7,156.5 L264.0,153.6 L259.3,156.5 L260.6,151.1 L256.4,147.5 L261.9,147.1 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/><path d="M34.0,132.0 L36.1,137.1 L41.6,137.5 L37.4,141.1 L38.7,146.5 L34.0,143.6 L29.3,146.5 L30.6,141.1 L26.4,137.5 L31.9,137.1 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/></svg>` },
+            { num: '02', id: 'cry', simp: '哭', trad: '哭', pinyin: 'kū', en: 'Cry', tint: '#EAF0F8', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><path d="M78,310 L80,208 Q84,168 120,168 L180,168 Q216,168 220,208 L222,310 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M78,310 L80,208 Q84,168 120,168 L180,168 Q216,168 220,208 L222,310 Z" fill="#8CC09A"/><g transform="translate(150,112) scale(1.22)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-13,4 L-29,10 L-15,15" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13,4 L29,10 L15,15" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-14,44 Q-12,24 0,24 Q12,24 14,44 Q0,38 -14,44 Z" fill="#C9544D" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/><path d="M-22,16 Q-26,40 -24,62" fill="none" stroke="#9CCBF0" stroke-width="7" stroke-linecap="round"/><path d="M22,16 Q26,40 24,62" fill="none" stroke="#9CCBF0" stroke-width="7" stroke-linecap="round"/></g><path d="M56,107.9 Q64.8,120 56,127.7 Q47.2,120 56,107.9 Z" fill="#9CCBF0" stroke="#3D405B" stroke-width="3"/><path d="M246,99.9 Q254.8,112 246,119.7 Q237.2,112 246,99.9 Z" fill="#9CCBF0" stroke="#3D405B" stroke-width="3"/><path d="M40,161.2 Q46.4,170 40,175.6 Q33.6,170 40,161.2 Z" fill="#9CCBF0" stroke="#3D405B" stroke-width="3"/><path d="M262,159.2 Q268.4,168 262,173.6 Q255.6,168 262,159.2 Z" fill="#9CCBF0" stroke="#3D405B" stroke-width="3"/></svg>` },
+            { num: '03', id: 'run', simp: '跑', trad: '跑', pinyin: 'pǎo', en: 'Run', tint: '#FDF0EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><ellipse cx="150" cy="272" rx="64" ry="7" fill="#EDE6DA"/><path d="M228,150 L276,150" fill="none" stroke="#A9C7E8" stroke-width="4.5" stroke-linecap="round"/><path d="M236,176 L284,176" fill="none" stroke="#A9C7E8" stroke-width="4.5" stroke-linecap="round"/><path d="M226,202 L270,202" fill="none" stroke="#A9C7E8" stroke-width="4.5" stroke-linecap="round"/><path d="M158,202 L186,222 L214,236" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="224" cy="238" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M174,154 L200,168 L212,150" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="212" cy="150" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M158,202 L186,222 L214,236" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="224" cy="238" rx="13" ry="8" fill="#E07A5F"/><path d="M174,154 L200,168 L212,150" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="212" cy="150" r="9" fill="#FFDCC2"/><path d="M140,202 L112,212 L104,244" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="96" cy="250" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="121.0" y="140" width="54" height="50" rx="18" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="121.0" y="182" width="54" height="24" rx="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M124,154 L102,172 L92,160" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="160" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="125" cy="154" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="171" cy="154" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M140,202 L112,212 L104,244" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="96" cy="250" rx="13" ry="8" fill="#E07A5F"/><rect x="121.0" y="140" width="54" height="50" rx="18" fill="#8CC09A"/><rect x="121.0" y="182" width="54" height="24" rx="9" fill="#7EA6D8"/><path d="M124,154 L102,172 L92,160" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="92" cy="160" r="9" fill="#FFDCC2"/><circle cx="125" cy="154" r="12" fill="#8CC09A"/><circle cx="171" cy="154" r="12" fill="#8CC09A"/><g transform="translate(146,90) scale(1.0)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31,11 Q-22,-1 -13,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><path d="M13,11 Q22,-1 31,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-13,26 Q0,27 13,26 Q12,48 0,48 Q-12,48 -13,26 Z" fill="#C9544D" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/><path d="M-7,44 Q0,36 7,44 Q0,47.5 -7,44 Z" fill="#F29B9B"/></g><path d="M214,60 Q222,48 226,62 A6,6 0 1,1 214,60 Z" fill="#9CCBF0" stroke="#3D405B" stroke-width="3"/></svg>` },
+            { num: '04', id: 'climb', simp: '爬', trad: '爬', pinyin: 'pá', en: 'Climb', tint: '#EBF4EE', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><g transform="translate(22,30) scale(0.86)"><circle cx="150" cy="36" r="46" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="214" cy="26" r="50" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="262" cy="56" r="38" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="108" cy="70" r="30" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="150" cy="36" r="46" fill="#A9D3B3"/><circle cx="214" cy="26" r="50" fill="#8CC09A"/><circle cx="262" cy="56" r="38" fill="#A9D3B3"/><circle cx="108" cy="70" r="30" fill="#8CC09A"/><rect x="176" y="56" width="46" height="222" rx="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M218,150 L262,122" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="176" y="56" width="46" height="222" rx="8" fill="#C9996A"/><path d="M218,150 L262,122" fill="none" stroke="#C9996A" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M188,120 q6,8 0,16 M206,200 q-6,8 0,16 M190,250 q6,8 0,16" fill="none" stroke="#A97B50" stroke-width="3.5" stroke-linecap="round"/><path d="M262,122 L272,112" fill="none" stroke="#3D405B" stroke-width="9.1" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="274" cy="110" rx="14" ry="9" transform="rotate(-30 274 110)" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M262,122 L272,112" fill="none" stroke="#8CC09A" stroke-width="0.1" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="274" cy="110" rx="14" ry="9" transform="rotate(-30 274 110)" fill="#8CC09A"/><ellipse cx="199" cy="280" rx="70" ry="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="199" cy="280" rx="70" ry="12" fill="#B9DBA8"/><path d="M262,250 L262,182 M248,198 L262,182 L276,198" fill="none" stroke="#E07A5F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="0"/><path d="M150,232 Q104,252 104,214 Q104,190 126,200" fill="none" stroke="#3D405B" stroke-width="18.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,232 L184,262" fill="none" stroke="#3D405B" stroke-width="23.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="188" cy="264" rx="10" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M150,232 Q104,252 104,214 Q104,190 126,200" fill="none" stroke="#B07A52" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M150,232 L184,262" fill="none" stroke="#B07A52" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="188" cy="264" rx="10" ry="8" fill="#F6DCC0"/><ellipse cx="160" cy="204" rx="30" ry="38" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M174,226 L198,218" fill="none" stroke="#3D405B" stroke-width="23.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="200" cy="216" rx="10" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M172,178 L200,120" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="202" cy="114" r="10" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M152,182 L192,170" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="196" cy="168" r="9.5" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="160" cy="204" rx="30" ry="38" fill="#B07A52"/><path d="M174,226 L198,218" fill="none" stroke="#B07A52" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="200" cy="216" rx="10" ry="8" fill="#F6DCC0"/><path d="M172,178 L200,120" fill="none" stroke="#B07A52" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="202" cy="114" r="10" fill="#F6DCC0"/><path d="M152,182 L192,170" fill="none" stroke="#B07A52" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="196" cy="168" r="9.5" fill="#F6DCC0"/><ellipse cx="158" cy="212" rx="16" ry="20" fill="#F6DCC0"/><circle cx="102" cy="142" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="178" cy="142" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="140" cy="140" r="38" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="102" cy="142" r="13" fill="#B07A52"/><circle cx="178" cy="142" r="13" fill="#B07A52"/><circle cx="140" cy="140" r="38" fill="#B07A52"/><circle cx="102" cy="142" r="6.5" fill="#F6DCC0"/><circle cx="178" cy="142" r="6.5" fill="#F6DCC0"/><path d="M112,146 Q110,118 130,122 Q140,114 150,122 Q170,118 168,146 Q170,172 140,172 Q110,172 112,146 Z" fill="#F6DCC0"/><ellipse cx="128" cy="136" rx="5.5" ry="7" fill="#3D405B"/><circle cx="130" cy="133.4" r="2.2" fill="#fff"/><circle cx="126.4" cy="138.4" r="1.1" fill="#fff"/><ellipse cx="119" cy="152" rx="6.5" ry="4" fill="#F4A3A0" opacity=".9"/><ellipse cx="152" cy="136" rx="5.5" ry="7" fill="#3D405B"/><circle cx="154" cy="133.4" r="2.2" fill="#fff"/><circle cx="150.4" cy="138.4" r="1.1" fill="#fff"/><ellipse cx="161" cy="152" rx="6.5" ry="4" fill="#F4A3A0" opacity=".9"/><ellipse cx="140" cy="149" rx="3" ry="2.2" fill="#8A5A3C"/><path d="M132,156 Q140,165 148,156" fill="none" stroke="#3D405B" stroke-width="3.2" stroke-linecap="round"/></g></svg>` },
+            { num: '05', id: 'walk', simp: '走', trad: '走', pinyin: 'zǒu', en: 'Walk', tint: '#FEF8EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><ellipse cx="150" cy="268" rx="58" ry="7" fill="#EDE6DA"/><path d="M160,205 L172,232 L184,255" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="190" cy="260" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M174,156 L190,178 L200,196" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="196" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M160,205 L172,232 L184,255" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="190" cy="260" rx="13" ry="8" fill="#E07A5F"/><path d="M174,156 L190,178 L200,196" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="200" cy="196" r="9" fill="#FFDCC2"/><path d="M140,205 L128,232 L118,258" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="110" cy="262" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="142" width="54" height="50" rx="18" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="184" width="54" height="24" rx="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M126,156 L114,180 L106,198" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="106" cy="198" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="127" cy="156" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="173" cy="156" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M140,205 L128,232 L118,258" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="110" cy="262" rx="13" ry="8" fill="#E07A5F"/><rect x="123.0" y="142" width="54" height="50" rx="18" fill="#8CC09A"/><rect x="123.0" y="184" width="54" height="24" rx="9" fill="#7EA6D8"/><path d="M126,156 L114,180 L106,198" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="106" cy="198" r="9" fill="#FFDCC2"/><circle cx="127" cy="156" r="12" fill="#8CC09A"/><circle cx="173" cy="156" r="12" fill="#8CC09A"/><g transform="translate(150,92) scale(1.0)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="-19.5" cy="4.5" r="3" fill="#fff"/><circle cx="-24.2" cy="11" r="1.5" fill="#fff"/><ellipse cx="22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="24.5" cy="4.5" r="3" fill="#fff"/><circle cx="19.8" cy="11" r="1.5" fill="#fff"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-8,28 Q0,36 8,28" fill="none" stroke="#3D405B" stroke-width="3.5" stroke-linecap="round"/></g><ellipse cx="232" cy="268" rx="6" ry="3.5" fill="#E6DFD3"/><ellipse cx="256" cy="262" rx="6" ry="3.5" fill="#E6DFD3"/><ellipse cx="276" cy="268" rx="6" ry="3.5" fill="#E6DFD3"/></svg>` },
+            { num: '06', id: 'stand', simp: '站', trad: '站', pinyin: 'zhàn', en: 'Stand', tint: '#EAF0F8', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><ellipse cx="150" cy="268" rx="52" ry="7" fill="#EDE6DA"/><path d="M139,205 L138,258" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M161,205 L162,258" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="130" cy="262" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="170" cy="262" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M126,156 L114,182 L112,204" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="204" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M174,156 L186,182 L188,204" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="188" cy="204" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="142" width="54" height="50" rx="18" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="184" width="54" height="24" rx="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="127" cy="156" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="173" cy="156" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M139,205 L138,258" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M161,205 L162,258" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="130" cy="262" rx="13" ry="8" fill="#E07A5F"/><ellipse cx="170" cy="262" rx="13" ry="8" fill="#E07A5F"/><path d="M126,156 L114,182 L112,204" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="112" cy="204" r="9" fill="#FFDCC2"/><path d="M174,156 L186,182 L188,204" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="188" cy="204" r="9" fill="#FFDCC2"/><rect x="123.0" y="142" width="54" height="50" rx="18" fill="#8CC09A"/><rect x="123.0" y="184" width="54" height="24" rx="9" fill="#7EA6D8"/><circle cx="127" cy="156" r="12" fill="#8CC09A"/><circle cx="173" cy="156" r="12" fill="#8CC09A"/><g transform="translate(150,92) scale(1.0)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="-19.5" cy="4.5" r="3" fill="#fff"/><circle cx="-24.2" cy="11" r="1.5" fill="#fff"/><ellipse cx="22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="24.5" cy="4.5" r="3" fill="#fff"/><circle cx="19.8" cy="11" r="1.5" fill="#fff"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-8,28 Q0,36 8,28" fill="none" stroke="#3D405B" stroke-width="3.5" stroke-linecap="round"/></g></svg>` },
+            { num: '07', id: 'sit', simp: '坐', trad: '坐', pinyin: 'zuò', en: 'Sit', tint: '#FDF0EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><ellipse cx="160" cy="276" rx="80" ry="7" fill="#EDE6DA"/><rect x="192" y="132" width="20" height="104" rx="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M114,240 L114,270" fill="none" stroke="#3D405B" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M200,240 L200,270" fill="none" stroke="#3D405B" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="98" y="222" width="118" height="20" rx="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="192" y="132" width="20" height="104" rx="8" fill="#E9B872"/><path d="M114,240 L114,270" fill="none" stroke="#E9B872" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M200,240 L200,270" fill="none" stroke="#E9B872" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><rect x="98" y="222" width="118" height="20" rx="8" fill="#E9B872"/><path d="M150,214 L104,216 L98,258" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="90" cy="262" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M150,214 L104,216 L98,258" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="90" cy="262" rx="13" ry="8" fill="#E07A5F"/><path d="M162,210 L124,208 L128,252" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="120" cy="256" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="133.0" y="160" width="54" height="50" rx="18" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="133.0" y="202" width="54" height="24" rx="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M136,174 L126,200 L124,212" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="124" cy="212" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M184,174 L190,198 L186,212" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="186" cy="212" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="137" cy="174" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="183" cy="174" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M162,210 L124,208 L128,252" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="120" cy="256" rx="13" ry="8" fill="#E07A5F"/><rect x="133.0" y="160" width="54" height="50" rx="18" fill="#8CC09A"/><rect x="133.0" y="202" width="54" height="24" rx="9" fill="#7EA6D8"/><path d="M136,174 L126,200 L124,212" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="124" cy="212" r="9" fill="#FFDCC2"/><path d="M184,174 L190,198 L186,212" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="186" cy="212" r="9" fill="#FFDCC2"/><circle cx="137" cy="174" r="12" fill="#8CC09A"/><circle cx="183" cy="174" r="12" fill="#8CC09A"/><g transform="translate(160,110) scale(1.0)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="-19.5" cy="4.5" r="3" fill="#fff"/><circle cx="-24.2" cy="11" r="1.5" fill="#fff"/><ellipse cx="22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="24.5" cy="4.5" r="3" fill="#fff"/><circle cx="19.8" cy="11" r="1.5" fill="#fff"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-8,28 Q0,36 8,28" fill="none" stroke="#3D405B" stroke-width="3.5" stroke-linecap="round"/></g></svg>` },
+            { num: '08', id: 'jump', simp: '跳', trad: '跳', pinyin: 'tiào', en: 'Jump', tint: '#EBF4EE', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><ellipse cx="150" cy="278" rx="42" ry="7" fill="#EDE6DA"/><path d="M112,262 Q120,252 128,262" fill="none" stroke="#C9C2B6" stroke-width="4.5" stroke-linecap="round"/><path d="M172,262 Q180,252 188,262" fill="none" stroke="#C9C2B6" stroke-width="4.5" stroke-linecap="round"/><path d="M139,185 L122,200 L134,222" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M161,185 L178,200 L166,222" fill="none" stroke="#3D405B" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="128" cy="228" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="172" cy="228" rx="13" ry="8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M126,134 L100,106 L76,76" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="76" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M174,134 L200,106 L224,76" fill="none" stroke="#3D405B" stroke-width="22.0" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224" cy="76" r="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="122" width="54" height="50" rx="18" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="123.0" y="164" width="54" height="24" rx="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="127" cy="136" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="173" cy="136" r="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M139,185 L122,200 L134,222" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M161,185 L178,200 L166,222" fill="none" stroke="#FFDCC2" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="128" cy="228" rx="13" ry="8" fill="#E07A5F"/><ellipse cx="172" cy="228" rx="13" ry="8" fill="#E07A5F"/><path d="M126,134 L100,106 L76,76" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="76" cy="76" r="9" fill="#FFDCC2"/><path d="M174,134 L200,106 L224,76" fill="none" stroke="#FFDCC2" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224" cy="76" r="9" fill="#FFDCC2"/><rect x="123.0" y="122" width="54" height="50" rx="18" fill="#8CC09A"/><rect x="123.0" y="164" width="54" height="24" rx="9" fill="#7EA6D8"/><circle cx="127" cy="136" r="12" fill="#8CC09A"/><circle cx="173" cy="136" r="12" fill="#8CC09A"/><g transform="translate(150,72) scale(1.0)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31,11 Q-22,-1 -13,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><path d="M13,11 Q22,-1 31,11" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-13,26 Q0,27 13,26 Q12,48 0,48 Q-12,48 -13,26 Z" fill="#C9544D" stroke="#3D405B" stroke-width="3.5" stroke-linejoin="round"/><path d="M-7,44 Q0,36 7,44 Q0,47.5 -7,44 Z" fill="#F29B9B"/></g><path d="M52.0,60.0 L54.6,66.4 L61.5,66.9 L56.3,71.4 L57.9,78.1 L52.0,74.5 L46.1,78.1 L47.7,71.4 L42.5,66.9 L49.4,66.4 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/><path d="M250.0,50.0 L253.2,57.6 L261.4,58.3 L255.1,63.7 L257.1,71.7 L250.0,67.4 L242.9,71.7 L244.9,63.7 L238.6,58.3 L246.8,57.6 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/><path d="M262.0,121.0 L263.9,125.5 L268.7,125.8 L265.0,129.0 L266.1,133.7 L262.0,131.2 L257.9,133.7 L259.0,129.0 L255.3,125.8 L260.1,125.5 Z" fill="#F2CC8F" stroke="#3D405B" stroke-width="3" stroke-linejoin="round"/></svg>` },
+            { num: '09', id: 'sleep', simp: '睡觉', trad: '睡覺', pinyin: 'shuìjiào', en: 'Sleep', tint: '#FEF8EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><rect x="22" y="118" width="26" height="150" rx="10" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M48,256 L48,272" fill="none" stroke="#3D405B" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M268,256 L268,272" fill="none" stroke="#3D405B" stroke-width="21.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="34" y="214" width="244" height="44" rx="12" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="22" y="118" width="26" height="150" rx="10" fill="#E9B872"/><path d="M48,256 L48,272" fill="none" stroke="#E9B872" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M268,256 L268,272" fill="none" stroke="#E9B872" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><rect x="34" y="214" width="244" height="44" rx="12" fill="#E9B872"/><rect x="48" y="168" width="96" height="52" rx="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><rect x="48" y="168" width="96" height="52" rx="22" fill="#EBF4EE"/><g transform="translate(104,158) scale(0.82)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M-31,7 Q-22,16 -13,7" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><path d="M13,7 Q22,16 31,7" fill="none" stroke="#3D405B" stroke-width="4" stroke-linecap="round"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><path d="M-5,30 Q0,33 5,30" fill="none" stroke="#3D405B" stroke-width="3.2" stroke-linecap="round"/></g><path d="M120,196 Q130,170 172,172 L262,172 Q274,172 274,186 L274,236 L120,236 Q112,216 120,196 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M120,196 Q130,170 172,172 L262,172 Q274,172 274,186 L274,236 L120,236 Q112,216 120,196 Z" fill="#F2CC8F"/><circle cx="160" cy="194" r="5" fill="#FDFBF7" opacity=".9"/><circle cx="196" cy="210" r="5" fill="#FDFBF7" opacity=".9"/><circle cx="232" cy="192" r="5" fill="#FDFBF7" opacity=".9"/><circle cx="250" cy="220" r="5" fill="#FDFBF7" opacity=".9"/><circle cx="176" cy="222" r="5" fill="#FDFBF7" opacity=".9"/><circle cx="214" cy="228" r="5" fill="#FDFBF7" opacity=".9"/><path d="M120,206 L274,206" stroke="#E5B76F" stroke-width="0"/><path d="M160,98 L180,98 L160,118 L180,118" fill="none" stroke="#6D9BD1" stroke-width="6.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M194,70 L220,70 L194,96 L220,96" fill="none" stroke="#6D9BD1" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M234,34 L266,34 L234,66 L266,66" fill="none" stroke="#6D9BD1" stroke-width="8.4" stroke-linecap="round" stroke-linejoin="round"/></svg>` },
+            { num: '10', id: 'drink', simp: '喝水', trad: '喝水', pinyin: 'hē shuǐ', en: 'Drink water', tint: '#EAF0F8', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><path d="M78,310 L80,218 Q84,178 120,178 L180,178 Q216,178 220,218 L222,310 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M78,310 L80,218 Q84,178 120,178 L180,178 Q216,178 220,218 L222,310 Z" fill="#8CC09A"/><g transform="translate(150,112) scale(1.15)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="-19.5" cy="4.5" r="3" fill="#fff"/><circle cx="-24.2" cy="11" r="1.5" fill="#fff"/><ellipse cx="22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="24.5" cy="4.5" r="3" fill="#fff"/><circle cx="19.8" cy="11" r="1.5" fill="#fff"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/></g><g transform="translate(150,160) rotate(-14)"><path d="M-26,-40 L26,-40 L20,40 Q19,48 10,48 L-10,48 Q-19,48 -20,40 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-26,-40 L26,-40 L20,40 Q19,48 10,48 L-10,48 Q-19,48 -20,40 Z" fill="#EAF4FC"/><path d="M-24,-14 L24,-14 L20,40 Q19,48 10,48 L-10,48 Q-19,48 -20,40 Z" fill="#9CCBF0"/><path d="M-14,-30 L-11,30" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".8"/></g><circle cx="112" cy="178" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="190" cy="168" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="112" cy="178" r="13" fill="#FFDCC2"/><circle cx="190" cy="168" r="13" fill="#FFDCC2"/></svg>` },
+            { num: '11', id: 'eat', simp: '吃饭', trad: '吃飯', pinyin: 'chīfàn', en: 'Eat', tint: '#FDF0EC', svg: `<svg class="w-14 h-14" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg"><path d="M78,310 L80,218 Q84,178 120,178 L180,178 Q216,178 220,218 L222,310 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M78,310 L80,218 Q84,178 120,178 L180,178 Q216,178 220,218 L222,310 Z" fill="#8CC09A"/><g transform="translate(150,108) scale(1.15)"><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#3D405B" stroke-width="15.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="61" cy="8" rx="13" ry="14" fill="#FFDCC2"/><ellipse cx="0" cy="0" rx="63" ry="57" fill="#FFDCC2"/><path d="M-65,8 C-72,-84 72,-84 65,8 L58,-6 Q50,-30 36,-22 Q26,-36 10,-24 Q-4,-38 -18,-24 Q-32,-36 -44,-20 Q-56,-26 -58,-6 Z" fill="#5A4334"/><path d="M2,-58 Q10,-72 22,-68" fill="none" stroke="#5A4334" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="-22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="-19.5" cy="4.5" r="3" fill="#fff"/><circle cx="-24.2" cy="11" r="1.5" fill="#fff"/><ellipse cx="22" cy="8" rx="7.5" ry="9.5" fill="#3D405B"/><circle cx="24.5" cy="4.5" r="3" fill="#fff"/><circle cx="19.8" cy="11" r="1.5" fill="#fff"/><ellipse cx="-37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="37" cy="24" rx="10" ry="6" fill="#F4A3A0" opacity=".85"/><ellipse cx="0" cy="18" rx="3" ry="2.2" fill="#E9A285"/><ellipse cx="0" cy="31" rx="6" ry="7" fill="#C9544D" stroke="#3D405B" stroke-width="3.5"/></g><path d="M70,222 Q76,200 102,196 Q122,186 142,196 Q166,200 170,222 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M64,218 L176,218 Q172,270 120,272 Q68,270 64,218 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="72" cy="240" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M70,222 Q76,200 102,196 Q122,186 142,196 Q166,200 170,222 Z" fill="#FFFFFF"/><path d="M64,218 L176,218 Q172,270 120,272 Q68,270 64,218 Z" fill="#E07A5F"/><circle cx="72" cy="240" r="13" fill="#FFDCC2"/><ellipse cx="98" cy="206" rx="4" ry="2.4" fill="#E9E2D6"/><ellipse cx="118" cy="198" rx="4" ry="2.4" fill="#E9E2D6"/><ellipse cx="138" cy="207" rx="4" ry="2.4" fill="#E9E2D6"/><ellipse cx="110" cy="212" rx="4" ry="2.4" fill="#E9E2D6"/><ellipse cx="150" cy="212" rx="4" ry="2.4" fill="#E9E2D6"/><path d="M86,244 L154,244" stroke="#FDF0EC" stroke-width="5" stroke-linecap="round"/><path d="M222,238 L184,170" fill="none" stroke="#3D405B" stroke-width="18.0" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="176" cy="160" rx="16" ry="11" transform="rotate(-30 176 160)" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><circle cx="220" cy="234" r="13" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round"/><path d="M222,238 L184,170" fill="none" stroke="#C9CED9" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="176" cy="160" rx="16" ry="11" transform="rotate(-30 176 160)" fill="#C9CED9"/><circle cx="220" cy="234" r="13" fill="#FFDCC2"/><ellipse cx="175" cy="157" rx="9" ry="5" fill="#FFFFFF" transform="rotate(-30 175 157)"/></svg>` },
+        ];
+
+        let currentScript = 'simp';
+        let currentSpeed = 0.92;
+        let isPlayingAll = false;
+        let playAllTimer = null;
+        let currentAudio = null;
+
+        // Detect restricted in-app browsers (WeChat, Instagram, TikTok, FB)
+        function checkInAppBrowser() {
+            const ua = navigator.userAgent || '';
+            if (/MicroMessenger|Instagram|BytedanceWebview|TikTok|FBAN|FBAV/i.test(ua)) {
+                document.getElementById('inapp-tip').classList.remove('hidden');
+            }
+        }
+
+        // Select the most natural Mandarin voice available on the user's phone/computer
+        function pickBestMandarinVoice(langPrefix) {
+            if (!('speechSynthesis' in window)) return null;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (!voices.length) return null;
+
+            const matching = voices.filter(v =>
+                v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(langPrefix.toLowerCase())
+            );
+            if (!matching.length) return null;
+
+            const preferredNames = ['tingting', 'xiaoxiao', 'meijia', 'google 普通话', 'google 國語', 'sin-ji', 'yaoyao', 'huihui'];
+            for (const keyword of preferredNames) {
+                const found = matching.find(v => v.name.toLowerCase().includes(keyword));
+                if (found) return found;
+            }
+            return matching[0];
+        }
+
+        // Speak a single Mandarin word and highlight its poster card
+        function speakWord(itemId, onFinished) {
+            const item = BODY_ITEMS.find(w => w.id === itemId);
+            if (!item) return;
+
+            const textToSpeak = currentScript === 'simp' ? item.simp : item.trad;
+            const langCode = currentScript === 'simp' ? 'zh-CN' : 'zh-TW';
+
+            // Highlight active card
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const cardEl = document.getElementById(`card-${item.id}`);
+            if (cardEl) {
+                cardEl.classList.add('is-playing');
+                if (isPlayingAll) {
+                    cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            }
+
+            const done = () => {
+                if (cardEl) cardEl.classList.remove('is-playing');
+                if (typeof onFinished === 'function') onFinished();
+            };
+
+            // Optional: play your own recording first
+            if (USE_RECORDINGS) {
+                if (currentAudio) { currentAudio.pause(); }
+                currentAudio = new Audio(`audio/${item.id}.mp3`);
+                currentAudio.playbackRate = currentSpeed > 0.75 ? 1 : 0.75;
+                currentAudio.onended = done;
+                currentAudio.onerror = () => speakWithVoice(textToSpeak, langCode, done);
+                currentAudio.play().catch(() => speakWithVoice(textToSpeak, langCode, done));
+                return;
+            }
+            speakWithVoice(textToSpeak, langCode, done);
+        }
+
+        function speakWithVoice(textToSpeak, langCode, done) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = langCode;
+                utterance.rate = currentSpeed;
+                utterance.pitch = 1.06;
+
+                const bestVoice = pickBestMandarinVoice(langCode);
+                if (bestVoice) {
+                    utterance.voice = bestVoice;
+                }
+
+                utterance.onend = done;
+                utterance.onerror = done;
+
+                window.speechSynthesis.speak(utterance);
+            } else {
+                setTimeout(done, 900);
+            }
+        }
+
+        // Handle user tapping an individual poster card
+        function handleCardTap(itemId) {
+            stopPlayAll();
+            speakWord(itemId);
+        }
+
+        // Play all words sequentially
+        function togglePlayAll() {
+            if (isPlayingAll) {
+                stopPlayAll();
+                return;
+            }
+
+            isPlayingAll = true;
+            const btn = document.getElementById('btn-play-all');
+            btn.textContent = '⏹ Stop';
+            btn.classList.remove('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+            btn.classList.add('bg-[#3D405B]');
+
+            let index = 0;
+            function playNext() {
+                if (!isPlayingAll || index >= BODY_ITEMS.length) {
+                    stopPlayAll();
+                    return;
+                }
+                const currentItem = BODY_ITEMS[index];
+                index++;
+                speakWord(currentItem.id, () => {
+                    if (isPlayingAll) {
+                        playAllTimer = setTimeout(playNext, 550);
+                    }
+                });
+            }
+
+            playNext();
+        }
+
+        function stopPlayAll() {
+            isPlayingAll = false;
+            clearTimeout(playAllTimer);
+            if (currentAudio) { currentAudio.pause(); }
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const btn = document.getElementById('btn-play-all');
+            if (btn) {
+                btn.textContent = '▶️ Play All';
+                btn.classList.add('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+                btn.classList.remove('bg-[#3D405B]');
+            }
+        }
+
+        // Switch Simplified / Traditional Chinese
+        function setScript(script) {
+            stopPlayAll();
+            currentScript = script;
+
+            document.getElementById('btn-simp').className = script === 'simp'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-trad').className = script === 'trad'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('poster-title-zh').textContent = script === 'simp' ? '(动作)' : '(動作)';
+            renderPosterCards();
+        }
+
+        // Switch Normal / Slow Audio Rate
+        function setSpeed(rate) {
+            currentSpeed = rate;
+            const isNormal = rate > 0.75;
+
+            document.getElementById('btn-normal').className = isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-slow').className = !isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+        }
+
+        // Render all Illustrated Poster Cards
+        function renderPosterCards() {
+            const container = document.getElementById('poster-cards-container');
+            container.innerHTML = BODY_ITEMS.map(item => {
+                const zhChar = currentScript === 'simp' ? item.simp : item.trad;
+                return `
+                    <button type="button" id="card-${item.id}" onclick="handleCardTap('${item.id}')"
+                        class="vocab-card w-full bg-white hover:bg-[#FCF2EF]/50 border-2 border-[#E6DFD3] rounded-2xl p-2.5 sm:p-3 flex items-center justify-between gap-3 text-left shadow-2xs cursor-pointer">
+
+                        <!-- Left: Number Pill + Round Pastel Illustration -->
+                        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center rounded-full border border-[#E6DFD3]" style="background-color: ${item.tint};">
+                            ${item.svg}
+                            <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-[#3D405B] text-white text-[10px] font-black flex items-center justify-center shadow-2xs">
+                                ${item.num}
+                            </span>
+                        </div>
+
+                        <!-- Middle: Chinese Character + Parent Pinyin + English -->
+                        <div class="flex-1 min-w-0">
+                            <div class="kai-font text-3xl sm:text-[34px] font-black text-[#3D405B] leading-none">
+                                ${zhChar}
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs sm:text-[13px] font-extrabold">
+                                <span class="text-[#E07A5F]">${item.pinyin}</span>
+                                <span class="text-[#D8CFC0]">•</span>
+                                <span class="text-[#6D718C]">${item.en}</span>
+                            </div>
+                        </div>
+
+                        <!-- Right: Tactile Listen Pill with Animated Soundwaves -->
+                        <div class="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl font-extrabold text-xs text-[#3D405B] border border-[#E6DFD3]"
+                            style="background-color: ${item.tint};">
+                            <span>🔊</span>
+                            <div class="flex items-center gap-0.5 h-4 text-[#E07A5F]" aria-hidden="true">
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // Preload speech voices on mobile/desktop
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                window.speechSynthesis.getVoices();
+            };
+        }
+
+        // Basic anti-copy & right-click protection
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's'].includes(e.key.toLowerCase())) {
+                e.preventDefault();
+            }
+        });
+
+        checkInAppBrowser();
+        renderPosterCards();
+    </script>
+</body>
+</html>

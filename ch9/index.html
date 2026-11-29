@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Prevent search engines from indexing this private buyer companion link -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Chapter 9: Nature (大自然) &bull; Parent Audio Poster</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Child-Friendly Fonts + Authentic Kai-Style Chinese Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+
+    <style>
+        :root {
+            --bg-cream: #FDFBF7;
+            --sage: #73A580;
+            --sage-deep: #52826B;
+            --sage-light: #EBF4EE;
+            --coral: #E07A5F;
+            --coral-deep: #C86449;
+            --coral-light: #FDF0EC;
+            --mustard: #F2CC8F;
+            --mustard-light: #FEF8EC;
+            --navy: #3D405B;
+            --slate: #6D718C;
+            --border-soft: #E6DFD3;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #EFEAE1;
+            color: var(--navy);
+            font-family: 'Nunito', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-display {
+            font-family: 'Fredoka', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+        }
+
+        .kai-font {
+            font-family: 'LXGW WenKai', 'KaiTi', 'STKaiti', 'BiauKai', 'Noto Sans SC', 'Noto Sans TC', serif;
+        }
+
+        /* Poster Frame Styling */
+        .poster-sheet {
+            background-color: var(--bg-cream);
+            background-image:
+                radial-gradient(circle at 0% 0%, rgba(115, 165, 128, 0.14) 0%, transparent 38%),
+                radial-gradient(circle at 100% 12%, rgba(224, 122, 95, 0.12) 0%, transparent 35%),
+                radial-gradient(circle at 50% 100%, rgba(242, 204, 143, 0.16) 0%, transparent 45%);
+        }
+
+        /* Active Playing Card State */
+        .vocab-card {
+            transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .vocab-card:active {
+            transform: scale(0.985);
+        }
+        .vocab-card.is-playing {
+            border-color: var(--coral) !important;
+            background-color: var(--coral-light) !important;
+            box-shadow: 0 8px 20px rgba(224, 122, 95, 0.16);
+        }
+
+        /* Equalizer Soundwave Animation */
+        @keyframes eqBar {
+            0%, 100% { height: 6px; }
+            50% { height: 18px; }
+        }
+        .eq-bar {
+            width: 3px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: currentColor;
+        }
+        .is-playing .eq-bar:nth-child(1) { animation: eqBar 0.55s infinite ease-in-out 0.0s; }
+        .is-playing .eq-bar:nth-child(2) { animation: eqBar 0.55s infinite ease-in-out 0.18s; }
+        .is-playing .eq-bar:nth-child(3) { animation: eqBar 0.55s infinite ease-in-out 0.35s; }
+    </style>
+</head>
+<body class="min-h-screen py-0 sm:py-6 px-0 sm:px-4 flex justify-center">
+
+    <!-- Main Mobile Poster Container -->
+    <div class="poster-sheet w-full max-w-[480px] min-h-screen sm:min-h-0 sm:rounded-[36px] sm:border-4 sm:border-white sm:shadow-2xl overflow-hidden flex flex-col justify-between relative">
+
+        <!-- Decorative Inner Frame (Desktop/Tablet) -->
+        <div class="hidden sm:block absolute inset-3 border-2 border-[#73A580]/25 rounded-[26px] pointer-events-none"></div>
+
+        <!-- TOP STICKY POSTER HEADER -->
+        <header class="sticky top-0 z-30 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#E6DFD3] px-4 pt-4 pb-3">
+            <!-- Top Pill & Chapter Tag -->
+            <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF4EE] border border-[#73A580]/40 text-[#52826B] text-[11px] font-extrabold tracking-wide uppercase">
+                    &#x1F33F; Screen-Free for Kids
+                </span>
+                <span class="text-[11px] font-extrabold text-[#6D718C] bg-white px-2.5 py-0.5 rounded-full border border-[#E6DFD3]">
+                    Chapter 9 &bull; Audio Poster
+                </span>
+            </div>
+
+            <!-- Poster Main Title -->
+            <div class="mt-2 text-center">
+                <h1 class="font-display text-[26px] sm:text-[28px] font-bold text-[#3D405B] leading-tight">
+                    Nature <span id="poster-title-zh" class="kai-font text-[#E07A5F]">(大自然)</span>
+                </h1>
+                <p class="text-xs font-bold text-[#6D718C] mt-0.5">
+                    Tap any word below to hear Mandarin pronunciation
+                </p>
+            </div>
+
+            <!-- Interactive Controls Bar -->
+            <div class="flex items-center justify-between gap-1.5 mt-3">
+                <!-- Simplified / Traditional Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-simp" onclick="setScript('simp')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer">
+                        &#x7B80;&#x4F53;&#x4E2D;&#x6587;
+                    </button>
+                    <button type="button" id="btn-trad" onclick="setScript('trad')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x7E41;&#x9AD4;&#x4E2D;&#x6587;
+                    </button>
+                </div>
+
+                <!-- Normal / Slow Speed Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-normal" onclick="setSpeed(0.92)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer">
+                        &#x1F407; Normal
+                    </button>
+                    <button type="button" id="btn-slow" onclick="setSpeed(0.58)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x1F422; Slow
+                    </button>
+                </div>
+
+                <!-- Play All Words Button -->
+                <button type="button" id="btn-play-all" onclick="togglePlayAll()"
+                    class="py-2 px-3 rounded-xl text-[11px] font-black bg-[#E07A5F] hover:bg-[#C86449] text-white shadow-xs transition cursor-pointer shrink-0">
+                    &#x25B6;&#xFE0F; Play All
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN POSTER BODY -->
+        <main class="px-4 pt-3.5 pb-6 space-y-3 relative z-10">
+
+            <!-- In-App Browser Tip (Shown automatically in WeChat / Instagram / TikTok) -->
+            <div id="inapp-tip" class="hidden bg-[#FEF8EC] border-2 border-[#F2CC8F] rounded-2xl p-3 text-xs font-bold text-[#6E4E1B] leading-snug">
+                &#x1F4A1; <strong>No sound?</strong> Tap <strong>"&bull;&bull;&bull;"</strong> at the top-right and choose <strong>"Open in Safari / Chrome"</strong> so audio plays clearly!
+            </div>
+
+            <!-- Illustrated Audio Cards List -->
+            <div id="poster-cards-container" class="space-y-2.5"></div>
+
+            <!-- Compact 3-Step Parent Play Tip -->
+            <section class="mt-4 bg-white/90 border-2 border-dashed border-[#73A580]/55 rounded-2xl p-3.5 space-y-1.5">
+                <div class="text-xs font-black uppercase tracking-wider text-[#52826B] flex items-center gap-1.5">
+                    <span>&#x1F3B2;</span>
+                    <span>Quick Screen-Free Play Ideas</span>
+                </div>
+                <p class="text-xs font-bold text-[#3D405B] leading-relaxed">
+                    <strong>1. Tap &amp; Find:</strong> Tap a word, say it together, then find its flashcard!<br>
+                    <strong>2. Nature Hunt:</strong> Take 3&ndash;4 flashcards outside. Find the real thing and say the word!<br>
+                    <strong>3. Tracing Tip:</strong> On Pages 10&ndash;22, start at the <strong>orange dot</strong> and follow the arrow!
+                </p>
+            </section>
+
+        </main>
+
+        <!-- POSTER FOOTER -->
+        <footer class="px-4 py-4 border-t border-[#E6DFD3] bg-white/70 text-center space-y-1 relative z-10">
+            <div class="text-xs font-extrabold text-[#3D405B]">
+                Mandarin Toddler Series &bull; Chapter 9: Nature
+            </div>
+            <div class="text-[10.5px] font-bold text-[#6D718C]">
+                &copy; Happy Printie &bull; Personal Use Only &bull; Screen-Free Learning
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Set to true after adding your own recordings as audio/<id>.mp3 (e.g. audio/one.mp3)
+        const USE_RECORDINGS = true;
+
+        // 11 Nature words (same order as the PDF)
+        const BODY_ITEMS = [
+            { num: '01', id: 'flower', simp: '花', trad: '花', pinyin: 'huā', en: 'Flower', tint: '#FDF0EC', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="95" y="96" width="10" height="88" rx="5" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="72" cy="150" rx="24" ry="11" transform="rotate(-30 72 150)" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="128" cy="138" rx="24" ry="11" transform="rotate(30 128 138)" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="95" y="96" width="10" height="88" rx="5" fill="#73A580" stroke="none"/><ellipse cx="72" cy="150" rx="24" ry="11" transform="rotate(-30 72 150)" fill="#8CC48A" stroke="none"/><ellipse cx="128" cy="138" rx="24" ry="11" transform="rotate(30 128 138)" fill="#8CC48A" stroke="none"/><circle cx="100.0" cy="41.0" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="128.6" cy="57.5" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="128.6" cy="90.5" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100.0" cy="107.0" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="71.4" cy="90.5" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="71.4" cy="57.5" r="22" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="74" r="25" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100.0" cy="41.0" r="22" fill="#F4A6B8" stroke="none"/><circle cx="128.6" cy="57.5" r="22" fill="#F4A6B8" stroke="none"/><circle cx="128.6" cy="90.5" r="22" fill="#F4A6B8" stroke="none"/><circle cx="100.0" cy="107.0" r="22" fill="#F4A6B8" stroke="none"/><circle cx="71.4" cy="90.5" r="22" fill="#F4A6B8" stroke="none"/><circle cx="71.4" cy="57.5" r="22" fill="#F4A6B8" stroke="none"/><circle cx="100" cy="74" r="25" fill="#F9D66E" stroke="none"/><ellipse cx="90.64" cy="74" rx="3.312" ry="4.4639999999999995" fill="#3D405B"/><circle cx="91.792" cy="72.272" r="1.3679999999999999" fill="#fff"/><circle cx="89.632" cy="75.584" r="0.648" fill="#fff"/><ellipse cx="83.44" cy="79.76" rx="3.96" ry="2.592" fill="#F6A5A5" opacity=".85"/><ellipse cx="109.36" cy="74" rx="3.312" ry="4.4639999999999995" fill="#3D405B"/><circle cx="110.512" cy="72.272" r="1.3679999999999999" fill="#fff"/><circle cx="108.352" cy="75.584" r="0.648" fill="#fff"/><ellipse cx="116.56" cy="79.76" rx="3.96" ry="2.592" fill="#F6A5A5" opacity=".85"/><path d="M96.4 78.32 Q100 83.0 103.6 78.32 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '02', id: 'grass', simp: '草', trad: '草', pinyin: 'cǎo', en: 'Grass', tint: '#EBF4EE', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="24" y="160" width="152" height="22" rx="11" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="24" y="160" width="152" height="22" rx="11" fill="#A9D49A" stroke="none"/><path d="M19.7 168 Q24.9 148.8 6.3 129.6 Q33.4 148.8 36.9 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M34.6 168 Q39.7 140.7 33.1 113.4 Q48.3 140.7 51.7 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M49.4 168 Q54.6 137.0 58.0 106.0 Q63.1 137.0 66.6 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M64.3 168 Q69.4 141.7 84.8 115.3 Q78.0 141.7 81.4 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M79.1 168 Q84.3 149.4 111.7 130.8 Q92.8 149.4 96.3 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M106.0 168 Q110.9 150.0 92.1 132.0 Q118.9 150.0 122.2 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M120.0 168 Q124.8 142.5 118.1 117.0 Q132.9 142.5 136.1 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M133.9 168 Q138.8 139.0 142.0 110.0 Q146.8 139.0 150.1 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M147.9 168 Q152.7 143.3 167.9 118.7 Q160.8 143.3 164.0 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M161.8 168 Q166.7 150.6 193.9 133.2 Q174.7 150.6 178.0 168 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M54.8 170 Q60.8 139.0 38.5 108.0 Q71.0 139.0 75.0 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M72.3 170 Q78.4 126.0 70.5 82.0 Q88.5 126.0 92.6 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M89.9 170 Q95.9 120.0 100.0 70.0 Q106.1 120.0 110.1 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M107.4 170 Q113.5 127.5 131.9 85.0 Q123.6 127.5 127.7 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M125.0 170 Q131.0 140.0 163.9 110.0 Q141.2 140.0 145.2 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M19.7 168 Q24.9 148.8 6.3 129.6 Q33.4 148.8 36.9 168 Z" fill="#73A580" stroke="none"/><path d="M34.6 168 Q39.7 140.7 33.1 113.4 Q48.3 140.7 51.7 168 Z" fill="#8CC48A" stroke="none"/><path d="M49.4 168 Q54.6 137.0 58.0 106.0 Q63.1 137.0 66.6 168 Z" fill="#73A580" stroke="none"/><path d="M64.3 168 Q69.4 141.7 84.8 115.3 Q78.0 141.7 81.4 168 Z" fill="#8CC48A" stroke="none"/><path d="M79.1 168 Q84.3 149.4 111.7 130.8 Q92.8 149.4 96.3 168 Z" fill="#73A580" stroke="none"/><path d="M106.0 168 Q110.9 150.0 92.1 132.0 Q118.9 150.0 122.2 168 Z" fill="#73A580" stroke="none"/><path d="M120.0 168 Q124.8 142.5 118.1 117.0 Q132.9 142.5 136.1 168 Z" fill="#8CC48A" stroke="none"/><path d="M133.9 168 Q138.8 139.0 142.0 110.0 Q146.8 139.0 150.1 168 Z" fill="#73A580" stroke="none"/><path d="M147.9 168 Q152.7 143.3 167.9 118.7 Q160.8 143.3 164.0 168 Z" fill="#8CC48A" stroke="none"/><path d="M161.8 168 Q166.7 150.6 193.9 133.2 Q174.7 150.6 178.0 168 Z" fill="#73A580" stroke="none"/><path d="M54.8 170 Q60.8 139.0 38.5 108.0 Q71.0 139.0 75.0 170 Z" fill="#73A580" stroke="none"/><path d="M72.3 170 Q78.4 126.0 70.5 82.0 Q88.5 126.0 92.6 170 Z" fill="#8CC48A" stroke="none"/><path d="M89.9 170 Q95.9 120.0 100.0 70.0 Q106.1 120.0 110.1 170 Z" fill="#73A580" stroke="none"/><path d="M107.4 170 Q113.5 127.5 131.9 85.0 Q123.6 127.5 127.7 170 Z" fill="#8CC48A" stroke="none"/><path d="M125.0 170 Q131.0 140.0 163.9 110.0 Q141.2 140.0 145.2 170 Z" fill="#73A580" stroke="none"/></svg>` },
+            { num: '03', id: 'mountain', simp: '山', trad: '山', pinyin: 'shān', en: 'Mountain', tint: '#EBF4EE', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="M98 176 L146 60 Q150 52 155 60 L196 176 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M98 176 L146 60 Q150 52 155 60 L196 176 Z" fill="#98BFA6" stroke="none"/><path d="M6 176 L80 34 Q86 24 92 34 L170 176 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M6 176 L80 34 Q86 24 92 34 L170 176 Z" fill="#AFCFA5" stroke="none"/><path d="M62 70 L80 34 Q86 24 92 34 L111 70 Q102 80 94 70 Q86 82 78 70 Q70 80 62 70 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M62 70 L80 34 Q86 24 92 34 L111 70 Q102 80 94 70 Q86 82 78 70 Q70 80 62 70 Z" fill="#FFFFFF" stroke="none"/><ellipse cx="73.0" cy="122" rx="4.6" ry="6.2" fill="#3D405B"/><circle cx="74.6" cy="119.6" r="1.9" fill="#fff"/><circle cx="71.6" cy="124.2" r="0.9" fill="#fff"/><ellipse cx="63.0" cy="130.0" rx="5.5" ry="3.6" fill="#F6A5A5" opacity=".85"/><ellipse cx="99.0" cy="122" rx="4.6" ry="6.2" fill="#3D405B"/><circle cx="100.6" cy="119.6" r="1.9" fill="#fff"/><circle cx="97.6" cy="124.2" r="0.9" fill="#fff"/><ellipse cx="109.0" cy="130.0" rx="5.5" ry="3.6" fill="#F6A5A5" opacity=".85"/><path d="M81.0 128.0 Q86 134.5 91.0 128.0 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '04', id: 'tree', simp: '树', trad: '樹', pinyin: 'shù', en: 'Tree', tint: '#EBF4EE', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="M88 112 L84 182 Q100 188 116 182 L112 112 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="74" r="46" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="62" cy="102" r="32" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="138" cy="102" r="32" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="62" y="96" width="76" height="38" rx="19" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M88 112 L84 182 Q100 188 116 182 L112 112 Z" fill="#BF8F68" stroke="none"/><circle cx="100" cy="74" r="46" fill="#8CC48A" stroke="none"/><circle cx="62" cy="102" r="32" fill="#8CC48A" stroke="none"/><circle cx="138" cy="102" r="32" fill="#8CC48A" stroke="none"/><rect x="62" y="96" width="76" height="38" rx="19" fill="#8CC48A" stroke="none"/><ellipse cx="87.65" cy="92" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="89.17" cy="89.72" r="1.805" fill="#fff"/><circle cx="86.32000000000001" cy="94.09" r="0.855" fill="#fff"/><ellipse cx="78.15" cy="99.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><ellipse cx="112.35" cy="92" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="113.86999999999999" cy="89.72" r="1.805" fill="#fff"/><circle cx="111.02" cy="94.09" r="0.855" fill="#fff"/><ellipse cx="121.85" cy="99.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><path d="M95.25 97.7 Q100 103.875 104.75 97.7 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '05', id: 'river', simp: '河', trad: '河', pinyin: 'hé', en: 'River', tint: '#EAF4FA', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="22" width="180" height="160" rx="26" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="10" y="22" width="180" height="160" rx="26" fill="#C7E3B8" stroke="none"/><path d="M104 22 C92 52 70 60 76 92 C82 122 132 126 128 156 C126 170 120 178 118 182 L66 182 C70 170 76 162 74 152 C70 130 34 120 38 90 C42 58 80 46 86 22 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M104 22 C92 52 70 60 76 92 C82 122 132 126 128 156 C126 170 120 178 118 182 L66 182 C70 170 76 162 74 152 C70 130 34 120 38 90 C42 58 80 46 86 22 Z" fill="#86C4E8" stroke="none"/><path d="M58 96 q8 -5 16 0 M92 148 q8 -5 16 0 M78 64 q6 -4 12 0" fill="none" stroke="#fff" stroke-width="4.05" stroke-linecap="round"/><path d="M133.8 92 Q135.9 82.7 115.4 73.4 Q139.6 82.7 141.0 92 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M140.1 92 Q142.2 78.8 133.7 65.6 Q145.9 78.8 147.3 92 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M146.4 92 Q148.5 77.0 150.0 62.0 Q152.2 77.0 153.6 92 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M152.7 92 Q154.8 79.2 168.3 66.5 Q158.5 79.2 159.9 92 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M159.0 92 Q161.1 83.0 186.6 74.0 Q164.8 83.0 166.2 92 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M133.8 92 Q135.9 82.7 115.4 73.4 Q139.6 82.7 141.0 92 Z" fill="#73A580" stroke="none"/><path d="M140.1 92 Q142.2 78.8 133.7 65.6 Q145.9 78.8 147.3 92 Z" fill="#8CC48A" stroke="none"/><path d="M146.4 92 Q148.5 77.0 150.0 62.0 Q152.2 77.0 153.6 92 Z" fill="#73A580" stroke="none"/><path d="M152.7 92 Q154.8 79.2 168.3 66.5 Q158.5 79.2 159.9 92 Z" fill="#8CC48A" stroke="none"/><path d="M159.0 92 Q161.1 83.0 186.6 74.0 Q164.8 83.0 166.2 92 Z" fill="#73A580" stroke="none"/><path d="M24.1 160 Q26.0 151.9 5.2 143.9 Q29.1 151.9 30.3 160 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M29.5 160 Q31.4 148.6 22.6 137.1 Q34.5 148.6 35.7 160 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M34.9 160 Q36.8 147.0 38.0 134.0 Q39.9 147.0 41.1 160 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M40.3 160 Q42.2 148.9 55.4 137.9 Q45.3 148.9 46.5 160 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M45.7 160 Q47.6 152.2 72.8 144.4 Q50.7 152.2 51.9 160 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M24.1 160 Q26.0 151.9 5.2 143.9 Q29.1 151.9 30.3 160 Z" fill="#73A580" stroke="none"/><path d="M29.5 160 Q31.4 148.6 22.6 137.1 Q34.5 148.6 35.7 160 Z" fill="#8CC48A" stroke="none"/><path d="M34.9 160 Q36.8 147.0 38.0 134.0 Q39.9 147.0 41.1 160 Z" fill="#73A580" stroke="none"/><path d="M40.3 160 Q42.2 148.9 55.4 137.9 Q45.3 148.9 46.5 160 Z" fill="#8CC48A" stroke="none"/><path d="M45.7 160 Q47.6 152.2 72.8 144.4 Q50.7 152.2 51.9 160 Z" fill="#73A580" stroke="none"/><ellipse cx="160" cy="150" rx="13" ry="9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><ellipse cx="160" cy="150" rx="13" ry="9" fill="#C9C2B8" stroke="none"/></svg>` },
+            { num: '06', id: 'sea', simp: '海', trad: '海', pinyin: 'hǎi', en: 'Sea', tint: '#EAF4FA', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="M10 62 Q32 50 55 62 T100 62 T145 62 T190 62 L190 150 L10 150 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 62 Q32 50 55 62 T100 62 T145 62 T190 62 L190 150 L10 150 Z" fill="#86C4E8" stroke="none"/><path d="M10 140 Q100 118 190 140 L190 172 Q190 184 178 184 L22 184 Q10 184 10 172 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M10 140 Q100 118 190 140 L190 172 Q190 184 178 184 L22 184 Q10 184 10 172 Z" fill="#F6E2B4" stroke="none"/><path d="M30 90 q10 -7 20 0 q10 7 20 0 M110 100 q10 -7 20 0 q10 7 20 0 M60 120 q10 -7 20 0" fill="none" stroke="#fff" stroke-width="4.05" stroke-linecap="round"/><path d="M118 40 L118 96 L152 96 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="116" y="36" width="5" height="64" rx="2" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M98 100 L162 100 Q156 116 146 116 L112 116 Q104 116 98 100 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M118 40 L118 96 L152 96 Z" fill="#FFFFFF" stroke="none"/><rect x="116" y="36" width="5" height="64" rx="2" fill="#BF8F68" stroke="none"/><path d="M98 100 L162 100 Q156 116 146 116 L112 116 Q104 116 98 100 Z" fill="#E07A5F" stroke="none"/><path d="M52 170 Q52 150 66 150 Q80 150 80 170 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M52 170 Q52 150 66 150 Q80 150 80 170 Z" fill="#F4A6B8" stroke="none"/></svg>` },
+            { num: '07', id: 'cloud', simp: '云', trad: '雲', pinyin: 'yún', en: 'Cloud', tint: '#EEF2F6', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="66.4" cy="118.9" r="31.5" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100.0" cy="91.6" r="39.9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="137.8" cy="112.6" r="32.550000000000004" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="104.2" cy="125.2" r="31.5" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="62.199999999999996" y="108.4" width="75.60000000000001" height="42.0" rx="21.0" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="66.4" cy="118.9" r="31.5" fill="#FFFFFF" stroke="none"/><circle cx="100.0" cy="91.6" r="39.9" fill="#FFFFFF" stroke="none"/><circle cx="137.8" cy="112.6" r="32.550000000000004" fill="#FFFFFF" stroke="none"/><circle cx="104.2" cy="125.2" r="31.5" fill="#FFFFFF" stroke="none"/><rect x="62.199999999999996" y="108.4" width="75.60000000000001" height="42.0" rx="21.0" fill="#FFFFFF" stroke="none"/><ellipse cx="85.7" cy="112" rx="5.06" ry="6.820000000000001" fill="#3D405B"/><circle cx="87.46000000000001" cy="109.36" r="2.09" fill="#fff"/><circle cx="84.16" cy="114.42" r="0.9900000000000001" fill="#fff"/><ellipse cx="74.7" cy="120.8" rx="6.050000000000001" ry="3.9600000000000004" fill="#F6A5A5" opacity=".85"/><ellipse cx="114.3" cy="112" rx="5.06" ry="6.820000000000001" fill="#3D405B"/><circle cx="116.06" cy="109.36" r="2.09" fill="#fff"/><circle cx="112.75999999999999" cy="114.42" r="0.9900000000000001" fill="#fff"/><ellipse cx="125.3" cy="120.8" rx="6.050000000000001" ry="3.9600000000000004" fill="#F6A5A5" opacity=".85"/><path d="M94.5 118.6 Q100 125.75 105.5 118.6 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '08', id: 'sun', simp: '太阳', trad: '太陽', pinyin: 'tàiyáng', en: 'Sun', tint: '#FEF8EC', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><polygon points="155.6,106.3 183.1,134.4 143.8,134.9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="134.9,143.8 134.4,183.1 106.3,155.6" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="93.7,155.6 65.6,183.1 65.1,143.8" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="56.2,134.9 16.9,134.4 44.4,106.3" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="44.4,93.7 16.9,65.6 56.2,65.1" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="65.1,56.2 65.6,16.9 93.7,44.4" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="106.3,44.4 134.4,16.9 134.9,56.2" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="143.8,65.1 183.1,65.6 155.6,93.7" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100" cy="100" r="54" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="155.6,106.3 183.1,134.4 143.8,134.9" fill="#F4B860" stroke="none"/><polygon points="134.9,143.8 134.4,183.1 106.3,155.6" fill="#F4B860" stroke="none"/><polygon points="93.7,155.6 65.6,183.1 65.1,143.8" fill="#F4B860" stroke="none"/><polygon points="56.2,134.9 16.9,134.4 44.4,106.3" fill="#F4B860" stroke="none"/><polygon points="44.4,93.7 16.9,65.6 56.2,65.1" fill="#F4B860" stroke="none"/><polygon points="65.1,56.2 65.6,16.9 93.7,44.4" fill="#F4B860" stroke="none"/><polygon points="106.3,44.4 134.4,16.9 134.9,56.2" fill="#F4B860" stroke="none"/><polygon points="143.8,65.1 183.1,65.6 155.6,93.7" fill="#F4B860" stroke="none"/><circle cx="100" cy="100" r="54" fill="#F9D66E" stroke="none"/><ellipse cx="83.75" cy="100" rx="5.75" ry="7.75" fill="#3D405B"/><circle cx="85.75" cy="97.0" r="2.375" fill="#fff"/><circle cx="82.0" cy="102.75" r="1.125" fill="#fff"/><ellipse cx="71.25" cy="110.0" rx="6.875" ry="4.5" fill="#F6A5A5" opacity=".85"/><ellipse cx="116.25" cy="100" rx="5.75" ry="7.75" fill="#3D405B"/><circle cx="118.25" cy="97.0" r="2.375" fill="#fff"/><circle cx="114.5" cy="102.75" r="1.125" fill="#fff"/><ellipse cx="128.75" cy="110.0" rx="6.875" ry="4.5" fill="#F6A5A5" opacity=".85"/><path d="M93.75 107.5 Q100 115.625 106.25 107.5 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '09', id: 'moon', simp: '月亮', trad: '月亮', pinyin: 'yuèliang', en: 'Moon', tint: '#F1EEF8', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><path d="M128 34 A68 68 0 1 0 128 166 A78 78 0 0 1 128 34 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M128 34 A68 68 0 1 0 128 166 A78 78 0 0 1 128 34 Z" fill="#F7DC7A" stroke="none"/><ellipse cx="57.65" cy="102" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="59.17" cy="99.72" r="1.805" fill="#fff"/><circle cx="56.32" cy="104.09" r="0.855" fill="#fff"/><ellipse cx="48.150000000000006" cy="109.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><ellipse cx="82.35" cy="102" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="83.86999999999999" cy="99.72" r="1.805" fill="#fff"/><circle cx="81.02" cy="104.09" r="0.855" fill="#fff"/><ellipse cx="91.85" cy="109.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><path d="M65.25 107.7 Q70 113.875 74.75 107.7 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/></svg>` },
+            { num: '10', id: 'stars', simp: '星星', trad: '星星', pinyin: 'xīngxing', en: 'Stars', tint: '#FEF8EC', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><polygon points="88.0,46.0 105.5,83.9 147.0,88.8 116.3,117.2 124.4,158.2 88.0,137.8 51.6,158.2 59.7,117.2 29.0,88.8 70.5,83.9" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="88.0,46.0 105.5,83.9 147.0,88.8 116.3,117.2 124.4,158.2 88.0,137.8 51.6,158.2 59.7,117.2 29.0,88.8 70.5,83.9" fill="#F9D66E" stroke="none"/><ellipse cx="77.6" cy="112" rx="3.6799999999999997" ry="4.960000000000001" fill="#3D405B"/><circle cx="78.88" cy="110.08" r="1.52" fill="#fff"/><circle cx="76.47999999999999" cy="113.76" r="0.7200000000000001" fill="#fff"/><ellipse cx="69.6" cy="118.4" rx="4.4" ry="2.8800000000000003" fill="#F6A5A5" opacity=".85"/><ellipse cx="98.4" cy="112" rx="3.6799999999999997" ry="4.960000000000001" fill="#3D405B"/><circle cx="99.68" cy="110.08" r="1.52" fill="#fff"/><circle cx="97.28" cy="113.76" r="0.7200000000000001" fill="#fff"/><ellipse cx="106.4" cy="118.4" rx="4.4" ry="2.8800000000000003" fill="#F6A5A5" opacity=".85"/><path d="M84.0 116.8 Q88 122.0 92.0 116.8 Z" fill="#E07A5F" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linejoin="round"/><polygon points="156.0,26.0 164.5,44.4 184.5,46.7 169.7,60.4 173.6,80.3 156.0,70.4 138.4,80.3 142.3,60.4 127.5,46.7 147.5,44.4" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><polygon points="156.0,26.0 164.5,44.4 184.5,46.7 169.7,60.4 173.6,80.3 156.0,70.4 138.4,80.3 142.3,60.4 127.5,46.7 147.5,44.4" fill="#F9D66E" stroke="none"/></svg>` },
+            { num: '11', id: 'rain', simp: '雨', trad: '雨', pinyin: 'yǔ', en: 'Rain', tint: '#EEF2F6', svg: `<svg class="w-14 h-14" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="71.2" cy="78.2" r="27.0" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="100.0" cy="54.8" r="34.2" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="132.4" cy="72.8" r="27.900000000000002" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="103.6" cy="83.6" r="27.0" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><rect x="67.6" y="69.2" width="64.8" height="36.0" rx="18.0" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><circle cx="71.2" cy="78.2" r="27.0" fill="#C3CDDC" stroke="none"/><circle cx="100.0" cy="54.8" r="34.2" fill="#C3CDDC" stroke="none"/><circle cx="132.4" cy="72.8" r="27.900000000000002" fill="#C3CDDC" stroke="none"/><circle cx="103.6" cy="83.6" r="27.0" fill="#C3CDDC" stroke="none"/><rect x="67.6" y="69.2" width="64.8" height="36.0" rx="18.0" fill="#C3CDDC" stroke="none"/><ellipse cx="87.65" cy="66" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="89.17" cy="63.72" r="1.805" fill="#fff"/><circle cx="86.32000000000001" cy="68.09" r="0.855" fill="#fff"/><ellipse cx="78.15" cy="73.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><ellipse cx="112.35" cy="66" rx="4.369999999999999" ry="5.89" fill="#3D405B"/><circle cx="113.86999999999999" cy="63.72" r="1.805" fill="#fff"/><circle cx="111.02" cy="68.09" r="0.855" fill="#fff"/><ellipse cx="121.85" cy="73.6" rx="5.225" ry="3.42" fill="#F6A5A5" opacity=".85"/><path d="M96.2 72.65 Q100 75.975 103.8 72.65" fill="none" stroke="#3D405B" stroke-width="2.6999999999999997" stroke-linecap="round"/><path d="M62 121.9 C65.45 131.1 72.35 136.85 72.35 143.75 A10.35 10.35 0 0 1 51.65 143.75 C51.65 136.85 58.55 131.1 62 121.9 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M62 121.9 C65.45 131.1 72.35 136.85 72.35 143.75 A10.35 10.35 0 0 1 51.65 143.75 C51.65 136.85 58.55 131.1 62 121.9 Z" fill="#7DBCE6" stroke="none"/><path d="M100 133.9 C103.45 143.1 110.35 148.85 110.35 155.75 A10.35 10.35 0 0 1 89.65 155.75 C89.65 148.85 96.55 143.1 100 133.9 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M100 133.9 C103.45 143.1 110.35 148.85 110.35 155.75 A10.35 10.35 0 0 1 89.65 155.75 C89.65 148.85 96.55 143.1 100 133.9 Z" fill="#7DBCE6" stroke="none"/><path d="M138 121.9 C141.45 131.1 148.35 136.85 148.35 143.75 A10.35 10.35 0 0 1 127.65 143.75 C127.65 136.85 134.55 131.1 138 121.9 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M138 121.9 C141.45 131.1 148.35 136.85 148.35 143.75 A10.35 10.35 0 0 1 127.65 143.75 C127.65 136.85 134.55 131.1 138 121.9 Z" fill="#7DBCE6" stroke="none"/><path d="M81 161.9 C84.45 171.1 91.35 176.85 91.35 183.75 A10.35 10.35 0 0 1 70.65 183.75 C70.65 176.85 77.55 171.1 81 161.9 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M81 161.9 C84.45 171.1 91.35 176.85 91.35 183.75 A10.35 10.35 0 0 1 70.65 183.75 C70.65 176.85 77.55 171.1 81 161.9 Z" fill="#7DBCE6" stroke="none"/><path d="M119 161.9 C122.45 171.1 129.35 176.85 129.35 183.75 A10.35 10.35 0 0 1 108.65 183.75 C108.65 176.85 115.55 171.1 119 161.9 Z" fill="#3D405B" stroke="#3D405B" stroke-width="9.0" stroke-linejoin="round" stroke-linecap="round"/><path d="M119 161.9 C122.45 171.1 129.35 176.85 129.35 183.75 A10.35 10.35 0 0 1 108.65 183.75 C108.65 176.85 115.55 171.1 119 161.9 Z" fill="#7DBCE6" stroke="none"/></svg>` }
+        ];
+
+        let currentScript = 'simp';
+        let currentSpeed = 0.92;
+        let isPlayingAll = false;
+        let playAllTimer = null;
+        let currentAudio = null;
+
+        // Detect restricted in-app browsers (WeChat, Instagram, TikTok, FB)
+        function checkInAppBrowser() {
+            const ua = navigator.userAgent || '';
+            if (/MicroMessenger|Instagram|BytedanceWebview|TikTok|FBAN|FBAV/i.test(ua)) {
+                document.getElementById('inapp-tip').classList.remove('hidden');
+            }
+        }
+
+        // Select the most natural Mandarin voice available on the user's phone/computer
+        function pickBestMandarinVoice(langPrefix) {
+            if (!('speechSynthesis' in window)) return null;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (!voices.length) return null;
+
+            const matching = voices.filter(v =>
+                v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(langPrefix.toLowerCase())
+            );
+            if (!matching.length) return null;
+
+            const preferredNames = ['tingting', 'xiaoxiao', 'meijia', 'google 普通话', 'google 國語', 'sin-ji', 'yaoyao', 'huihui'];
+            for (const keyword of preferredNames) {
+                const found = matching.find(v => v.name.toLowerCase().includes(keyword));
+                if (found) return found;
+            }
+            return matching[0];
+        }
+
+        // Speak a single Mandarin word and highlight its poster card
+        function speakWord(itemId, onFinished) {
+            const item = BODY_ITEMS.find(w => w.id === itemId);
+            if (!item) return;
+
+            const textToSpeak = currentScript === 'simp' ? item.simp : item.trad;
+            const langCode = currentScript === 'simp' ? 'zh-CN' : 'zh-TW';
+
+            // Highlight active card
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const cardEl = document.getElementById(`card-${item.id}`);
+            if (cardEl) {
+                cardEl.classList.add('is-playing');
+                if (isPlayingAll) {
+                    cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            }
+
+            const done = () => {
+                if (cardEl) cardEl.classList.remove('is-playing');
+                if (typeof onFinished === 'function') onFinished();
+            };
+
+            // Optional: play your own recording first
+            if (USE_RECORDINGS) {
+                if (currentAudio) { currentAudio.pause(); }
+                currentAudio = new Audio(`audio/${item.id}.mp3`);
+                currentAudio.playbackRate = currentSpeed > 0.75 ? 1 : 0.75;
+                currentAudio.onended = done;
+                currentAudio.onerror = () => speakWithVoice(textToSpeak, langCode, done);
+                currentAudio.play().catch(() => speakWithVoice(textToSpeak, langCode, done));
+                return;
+            }
+            speakWithVoice(textToSpeak, langCode, done);
+        }
+
+        function speakWithVoice(textToSpeak, langCode, done) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = langCode;
+                utterance.rate = currentSpeed;
+                utterance.pitch = 1.06;
+
+                const bestVoice = pickBestMandarinVoice(langCode);
+                if (bestVoice) {
+                    utterance.voice = bestVoice;
+                }
+
+                utterance.onend = done;
+                utterance.onerror = done;
+
+                window.speechSynthesis.speak(utterance);
+            } else {
+                setTimeout(done, 900);
+            }
+        }
+
+        // Handle user tapping an individual poster card
+        function handleCardTap(itemId) {
+            stopPlayAll();
+            speakWord(itemId);
+        }
+
+        // Play all words sequentially
+        function togglePlayAll() {
+            if (isPlayingAll) {
+                stopPlayAll();
+                return;
+            }
+
+            isPlayingAll = true;
+            const btn = document.getElementById('btn-play-all');
+            btn.textContent = '⏹ Stop';
+            btn.classList.remove('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+            btn.classList.add('bg-[#3D405B]');
+
+            let index = 0;
+            function playNext() {
+                if (!isPlayingAll || index >= BODY_ITEMS.length) {
+                    stopPlayAll();
+                    return;
+                }
+                const currentItem = BODY_ITEMS[index];
+                index++;
+                speakWord(currentItem.id, () => {
+                    if (isPlayingAll) {
+                        playAllTimer = setTimeout(playNext, 550);
+                    }
+                });
+            }
+
+            playNext();
+        }
+
+        function stopPlayAll() {
+            isPlayingAll = false;
+            clearTimeout(playAllTimer);
+            if (currentAudio) { currentAudio.pause(); }
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const btn = document.getElementById('btn-play-all');
+            if (btn) {
+                btn.textContent = '▶️ Play All';
+                btn.classList.add('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+                btn.classList.remove('bg-[#3D405B]');
+            }
+        }
+
+        // Switch Simplified / Traditional Chinese
+        function setScript(script) {
+            stopPlayAll();
+            currentScript = script;
+
+            document.getElementById('btn-simp').className = script === 'simp'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-trad').className = script === 'trad'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('poster-title-zh').textContent = script === 'simp' ? '(大自然)' : '(大自然)';
+            renderPosterCards();
+        }
+
+        // Switch Normal / Slow Audio Rate
+        function setSpeed(rate) {
+            currentSpeed = rate;
+            const isNormal = rate > 0.75;
+
+            document.getElementById('btn-normal').className = isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-slow').className = !isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+        }
+
+        // Render all Illustrated Poster Cards
+        function renderPosterCards() {
+            const container = document.getElementById('poster-cards-container');
+            container.innerHTML = BODY_ITEMS.map(item => {
+                const zhChar = currentScript === 'simp' ? item.simp : item.trad;
+                return `
+                    <button type="button" id="card-${item.id}" onclick="handleCardTap('${item.id}')"
+                        class="vocab-card w-full bg-white hover:bg-[#FCF2EF]/50 border-2 border-[#E6DFD3] rounded-2xl p-2.5 sm:p-3 flex items-center justify-between gap-3 text-left shadow-2xs cursor-pointer">
+
+                        <!-- Left: Number Pill + Round Pastel Illustration -->
+                        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center rounded-full border border-[#E6DFD3]" style="background-color: ${item.tint};">
+                            ${item.svg}
+                            <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-[#3D405B] text-white text-[10px] font-black flex items-center justify-center shadow-2xs">
+                                ${item.num}
+                            </span>
+                        </div>
+
+                        <!-- Middle: Chinese Character + Parent Pinyin + English -->
+                        <div class="flex-1 min-w-0">
+                            <div class="kai-font text-3xl sm:text-[34px] font-black text-[#3D405B] leading-none">
+                                ${zhChar}
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs sm:text-[13px] font-extrabold">
+                                <span class="text-[#E07A5F]">${item.pinyin}</span>
+                                <span class="text-[#D8CFC0]">•</span>
+                                <span class="text-[#6D718C]">${item.en}</span>
+                            </div>
+                        </div>
+
+                        <!-- Right: Tactile Listen Pill with Animated Soundwaves -->
+                        <div class="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl font-extrabold text-xs text-[#3D405B] border border-[#E6DFD3]"
+                            style="background-color: ${item.tint};">
+                            <span>🔊</span>
+                            <div class="flex items-center gap-0.5 h-4 text-[#E07A5F]" aria-hidden="true">
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // Preload speech voices on mobile/desktop
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                window.speechSynthesis.getVoices();
+            };
+        }
+
+        // Basic anti-copy & right-click protection
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's'].includes(e.key.toLowerCase())) {
+                e.preventDefault();
+            }
+        });
+
+        checkInAppBrowser();
+        renderPosterCards();
+    </script>
+</body>
+</html>
