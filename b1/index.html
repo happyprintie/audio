@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Prevent search engines from indexing this private buyer companion link -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Lesson 1: Bounce the Ball (&#x62CD;&#x7403;) &bull; Little Reader 100 Audio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Child-Friendly Fonts + Authentic Kai-Style Chinese Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+
+    <style>
+        :root {
+            --bg-cream: #FDFBF7;
+            --sage: #73A580;
+            --sage-deep: #52826B;
+            --sage-light: #EBF4EE;
+            --coral: #E07A5F;
+            --coral-deep: #C86449;
+            --coral-light: #FDF0EC;
+            --mustard: #F2CC8F;
+            --mustard-light: #FEF8EC;
+            --navy: #3D405B;
+            --slate: #6D718C;
+            --border-soft: #E6DFD3;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #EFEAE1;
+            color: var(--navy);
+            font-family: 'Nunito', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-display {
+            font-family: 'Fredoka', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+        }
+
+        .kai-font {
+            font-family: 'LXGW WenKai', 'KaiTi', 'STKaiti', 'BiauKai', 'Noto Sans SC', 'Noto Sans TC', serif;
+        }
+
+        /* Poster Frame Styling */
+        .poster-sheet {
+            background-color: var(--bg-cream);
+            background-image:
+                radial-gradient(circle at 0% 0%, rgba(115, 165, 128, 0.14) 0%, transparent 38%),
+                radial-gradient(circle at 100% 12%, rgba(224, 122, 95, 0.12) 0%, transparent 35%),
+                radial-gradient(circle at 50% 100%, rgba(242, 204, 143, 0.16) 0%, transparent 45%);
+        }
+
+        /* Active Playing Card State */
+        .vocab-card {
+            transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .vocab-card:active {
+            transform: scale(0.985);
+        }
+        .vocab-card.is-playing {
+            border-color: var(--coral) !important;
+            background-color: var(--coral-light) !important;
+            box-shadow: 0 8px 20px rgba(224, 122, 95, 0.16);
+        }
+
+        /* Equalizer Soundwave Animation */
+        @keyframes eqBar {
+            0%, 100% { height: 6px; }
+            50% { height: 18px; }
+        }
+        .eq-bar {
+            width: 3px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: currentColor;
+        }
+        .is-playing .eq-bar:nth-child(1) { animation: eqBar 0.55s infinite ease-in-out 0.0s; }
+        .is-playing .eq-bar:nth-child(2) { animation: eqBar 0.55s infinite ease-in-out 0.18s; }
+        .is-playing .eq-bar:nth-child(3) { animation: eqBar 0.55s infinite ease-in-out 0.35s; }
+    </style>
+</head>
+<body class="min-h-screen py-0 sm:py-6 px-0 sm:px-4 flex justify-center">
+
+    <!-- Main Mobile Poster Container -->
+    <div class="poster-sheet w-full max-w-[480px] min-h-screen sm:min-h-0 sm:rounded-[36px] sm:border-4 sm:border-white sm:shadow-2xl overflow-hidden flex flex-col justify-between relative">
+
+        <!-- Decorative Inner Frame (Desktop/Tablet) -->
+        <div class="hidden sm:block absolute inset-3 border-2 border-[#73A580]/25 rounded-[26px] pointer-events-none"></div>
+
+        <!-- TOP STICKY POSTER HEADER -->
+        <header class="sticky top-0 z-30 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#E6DFD3] px-4 pt-4 pb-3">
+            <!-- Top Pill & Chapter Tag -->
+            <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF4EE] border border-[#73A580]/40 text-[#52826B] text-[11px] font-extrabold tracking-wide uppercase">
+                    &#x1F338; Little Reader 100
+                </span>
+                <span class="text-[11px] font-extrabold text-[#6D718C] bg-white px-2.5 py-0.5 rounded-full border border-[#E6DFD3]">
+                    Lesson 1 &bull; Audio Poster
+                </span>
+            </div>
+
+            <!-- Poster Main Title -->
+            <div class="mt-2 text-center">
+                <h1 class="font-display text-[26px] sm:text-[28px] font-bold text-[#3D405B] leading-tight">
+                    Bounce the Ball <span id="poster-title-zh" class="kai-font text-[#E07A5F]">(&#x62CD;&#x7403;)</span>
+                </h1>
+                <p class="text-xs font-bold text-[#6D718C] mt-0.5">
+                    Tap a character or a sentence to hear it
+                </p>
+            </div>
+
+            <!-- Interactive Controls Bar -->
+            <div class="flex items-center justify-between gap-1.5 mt-3">
+                <!-- Simplified / Traditional Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-simp" onclick="setScript('simp')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer">
+                        &#x7B80;&#x4F53;&#x4E2D;&#x6587;
+                    </button>
+                    <button type="button" id="btn-trad" onclick="setScript('trad')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x7E41;&#x9AD4;&#x4E2D;&#x6587;
+                    </button>
+                </div>
+
+                <!-- Normal / Slow Speed Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-normal" onclick="setSpeed(0.92)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer">
+                        &#x1F407; Normal
+                    </button>
+                    <button type="button" id="btn-slow" onclick="setSpeed(0.58)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x1F422; Slow
+                    </button>
+                </div>
+
+                <!-- Play All Words Button -->
+                <button type="button" id="btn-play-all" onclick="togglePlayAll()"
+                    class="py-2 px-3 rounded-xl text-[11px] font-black bg-[#E07A5F] hover:bg-[#C86449] text-white shadow-xs transition cursor-pointer shrink-0">
+                    &#x25B6;&#xFE0F; Play All
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN POSTER BODY -->
+        <main class="px-4 pt-3.5 pb-6 space-y-3 relative z-10">
+
+            <!-- In-App Browser Tip (Shown automatically in WeChat / Instagram / TikTok) -->
+            <div id="inapp-tip" class="hidden bg-[#FEF8EC] border-2 border-[#F2CC8F] rounded-2xl p-3 text-xs font-bold text-[#6E4E1B] leading-snug">
+                &#x1F4A1; <strong>No sound?</strong> Tap <strong>"&bull;&bull;&bull;"</strong> at the top-right and choose <strong>"Open in Safari / Chrome"</strong> so audio plays clearly!
+            </div>
+
+            <!-- Illustrated Audio Cards List -->
+            <div id="poster-cards-container" class="space-y-2.5"></div>
+
+            <!-- Compact 3-Step Parent Play Tip -->
+            <section class="mt-4 bg-white/90 border-2 border-dashed border-[#73A580]/55 rounded-2xl p-3.5 space-y-1.5">
+                <div class="text-xs font-black uppercase tracking-wider text-[#52826B] flex items-center gap-1.5">
+                    <span>&#x1F3B2;</span>
+                    <span>Quick Screen-Free Play Ideas</span>
+                </div>
+                <p class="text-xs font-bold text-[#3D405B] leading-relaxed">
+                    <strong>1. Tap &amp; Say:</strong> Tap a character, say it together, then find its flashcard!<br>
+                    <strong>2. Read &amp; Build:</strong> Tap a sentence. Your child points to each character, then builds it with the tiles (Pages 5&ndash;8).<br>
+                    <strong>3. Tracing Tip:</strong> On Pages 9&ndash;20, start at the <strong>orange dot</strong> and follow the arrow!
+                </p>
+            </section>
+
+        </main>
+
+        <!-- POSTER FOOTER -->
+        <footer class="px-4 py-4 border-t border-[#E6DFD3] bg-white/70 text-center space-y-1 relative z-10">
+            <div class="text-xs font-extrabold text-[#3D405B]">
+                &#x5C0F;&#x82B1;&#x5F00; &middot; &#x767E;&#x5B57;&#x5C0F;&#x8FBE;&#x4EBA; &bull; Blooming Set &middot; Little Reader 100 &bull; Lesson 1: &#x62CD;&#x7403;
+            </div>
+            <div class="text-[10.5px] font-bold text-[#6D718C]">
+                &copy; Happy Printie &bull; Personal Use Only &bull; Screen-Free Learning
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Set to true after adding your own recordings as audio/<id>.mp3 (e.g. audio/one.mp3)
+        const USE_RECORDINGS = true;
+
+        // Blooming Set Lesson 1: 12 characters + 8 sentences (same order as the PDF)
+        const BODY_ITEMS = [{"kind": "char", "num": "01", "id": "ming", "simp": "明", "trad": "明", "pinyin": "míng", "en": "Xiaoming (boy's name)", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "02", "id": "li", "simp": "丽", "trad": "麗", "pinyin": "lì", "en": "Xiaoli (girl's name)", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "03", "id": "xiao4", "simp": "笑", "trad": "笑", "pinyin": "xiào", "en": "laugh", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "04", "id": "yi", "simp": "一", "trad": "一", "pinyin": "yī", "en": "one", "tint": "#EAF0F8", "svg": ""}, {"kind": "char", "num": "05", "id": "zai", "simp": "在", "trad": "在", "pinyin": "zài", "en": "is …-ing", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "06", "id": "da", "simp": "大", "trad": "大", "pinyin": "dà", "en": "big", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "07", "id": "ye", "simp": "也", "trad": "也", "pinyin": "yě", "en": "also, too", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "08", "id": "xiao", "simp": "小", "trad": "小", "pinyin": "xiǎo", "en": "small", "tint": "#EAF0F8", "svg": ""}, {"kind": "char", "num": "09", "id": "shou", "simp": "手", "trad": "手", "pinyin": "shǒu", "en": "hand", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "10", "id": "pai", "simp": "拍", "trad": "拍", "pinyin": "pāi", "en": "pat, bounce, clap", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "11", "id": "qiu", "simp": "球", "trad": "球", "pinyin": "qiú", "en": "ball", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "12", "id": "le", "simp": "了", "trad": "了", "pinyin": "le", "en": "shows it happened", "tint": "#EAF0F8", "svg": ""}, {"kind": "sent", "num": "1", "id": "s1", "simp": "小明拍球。", "trad": "小明拍球。", "pinyin": "Xiǎomíng pāi qiú.", "en": "Xiaoming bounces the ball.", "tint": "#FEF8EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"61.969\" y=\"74.9296\" width=\"32.062\" height=\"24.633000000000003\" rx=\"7.82\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"61.969\" y=\"95.29288\" width=\"32.062\" height=\"13.1376\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#73A580\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#73A580\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><rect x=\"61.969\" y=\"74.9296\" width=\"32.062\" height=\"24.633000000000003\" rx=\"7.82\" fill=\"#73A580\"/><rect x=\"61.969\" y=\"95.29288\" width=\"32.062\" height=\"13.1376\" rx=\"3.7536\" fill=\"#7FA7D6\"/></g><g><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#FDE3CF\"/></g><path d=\"M47.345600000000005,47.716 Q48.284,17.374399999999998 78,18.0 Q107.71600000000001,17.374399999999998 108.6544,47.716 Q99.896,36.768 88.94800000000001,34.2656 Q81.128,39.896 74.872,33.64 Q56.104,35.204 47.345600000000005,47.716 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><path d=\"M76.436,18.625600000000002 Q81.128,8.616 87.384,11.118400000000001\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><ellipse cx=\"66.1136\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"67.20840000000001\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"65.1752\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><ellipse cx=\"89.8864\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"90.9812\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"88.948\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><path d=\"M73.30799999999999,62.4176 Q78,68.6736 82.69200000000001,62.4176 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"58.6064\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"97.39359999999999\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"78\" cy=\"58.0384\" rx=\"1.2512\" ry=\"0.9384\" fill=\"#E8A48C\"/><path d=\"M130.484,104.1336 L130.484,132\" stroke=\"#3D405B\" stroke-width=\"3\" stroke-dasharray=\"2 7\" stroke-linecap=\"round\" opacity=\".6\"/><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"#FFFFFF\"/><clipPath id=\"c13016022\"><circle cx=\"130.484\" cy=\"160\" r=\"22\"/></clipPath><g clip-path=\"url(#c13016022)\"><path d=\"M127.18400000000001,133.6 Q109.584,160 127.18400000000001,186.4 L101.88400000000001,186.4 L101.88400000000001,133.6 Z\" fill=\"#E07A5F\"/><path d=\"M133.78400000000002,133.6 Q151.38400000000001,160 133.78400000000002,186.4 L159.084,186.4 L159.084,133.6 Z\" fill=\"#73A580\"/><path d=\"M127.18400000000001,133.6 Q109.584,160 127.18400000000001,186.4\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M133.78400000000002,133.6 Q151.38400000000001,160 133.78400000000002,186.4\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"122.784\" cy=\"149.0\" rx=\"3.52\" ry=\"1.98\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 122.784 149.0)\"/><path d=\"M102.48400000000001,194 Q116.48400000000001,188 130.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M130.484,194 Q144.484,188 158.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/></svg>"}, {"kind": "sent", "num": "2", "id": "s2", "simp": "小丽也拍球。", "trad": "小麗也拍球。", "pinyin": "Xiǎolì yě pāi qiú.", "en": "Xiaoli bounces the ball too.", "tint": "#EBF4EE", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M62.36,74.9296 L93.64,74.9296 L104.588,107.77359999999999 L51.412,107.77359999999999 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#6D718C\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#6D718C\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#E07A5F\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#E07A5F\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><path d=\"M62.36,74.9296 L93.64,74.9296 L104.588,107.77359999999999 L51.412,107.77359999999999 Z\" fill=\"#E07A5F\"/></g><g><ellipse cx=\"45.156\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"110.844\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"45.156\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#4A3B3B\"/><ellipse cx=\"110.844\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#4A3B3B\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#FDE3CF\"/></g><path d=\"M47.345600000000005,50.844 Q46.72,17.374399999999998 78,18.0 Q109.28,17.374399999999998 108.6544,50.844 Q101.46000000000001,38.332 84.256,36.1424 Q78,43.024 73.30799999999999,35.204 Q54.54,38.332 47.345600000000005,50.844 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><circle cx=\"49.848\" cy=\"38.332\" r=\"4.066400000000001\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><circle cx=\"106.152\" cy=\"38.332\" r=\"4.066400000000001\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><ellipse cx=\"66.1136\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"67.20840000000001\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"65.1752\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><ellipse cx=\"89.8864\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"90.9812\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"88.948\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><path d=\"M73.30799999999999,62.4176 Q78,68.6736 82.69200000000001,62.4176 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"58.6064\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"97.39359999999999\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"78\" cy=\"58.0384\" rx=\"1.2512\" ry=\"0.9384\" fill=\"#E8A48C\"/><path d=\"M130.484,104.1336 L130.484,132\" stroke=\"#3D405B\" stroke-width=\"3\" stroke-dasharray=\"2 7\" stroke-linecap=\"round\" opacity=\".6\"/><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"#FFFFFF\"/><clipPath id=\"c13016022\"><circle cx=\"130.484\" cy=\"160\" r=\"22\"/></clipPath><g clip-path=\"url(#c13016022)\"><path d=\"M127.18400000000001,133.6 Q109.584,160 127.18400000000001,186.4 L101.88400000000001,186.4 L101.88400000000001,133.6 Z\" fill=\"#E07A5F\"/><path d=\"M133.78400000000002,133.6 Q151.38400000000001,160 133.78400000000002,186.4 L159.084,186.4 L159.084,133.6 Z\" fill=\"#73A580\"/><path d=\"M127.18400000000001,133.6 Q109.584,160 127.18400000000001,186.4\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M133.78400000000002,133.6 Q151.38400000000001,160 133.78400000000002,186.4\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"130.484\" cy=\"160\" r=\"22\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"122.784\" cy=\"149.0\" rx=\"3.52\" ry=\"1.98\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 122.784 149.0)\"/><path d=\"M102.48400000000001,194 Q116.48400000000001,188 130.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M130.484,194 Q144.484,188 158.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/></svg>"}, {"kind": "sent", "num": "3", "id": "s3", "simp": "小明在拍大球。", "trad": "小明在拍大球。", "pinyin": "Xiǎomíng zài pāi dà qiú.", "en": "Xiaoming is bouncing a big ball.", "tint": "#FDF0EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"61.969\" y=\"74.9296\" width=\"32.062\" height=\"24.633000000000003\" rx=\"7.82\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"61.969\" y=\"95.29288\" width=\"32.062\" height=\"13.1376\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#73A580\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#73A580\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><rect x=\"61.969\" y=\"74.9296\" width=\"32.062\" height=\"24.633000000000003\" rx=\"7.82\" fill=\"#73A580\"/><rect x=\"61.969\" y=\"95.29288\" width=\"32.062\" height=\"13.1376\" rx=\"3.7536\" fill=\"#7FA7D6\"/></g><g><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#FDE3CF\"/></g><path d=\"M47.345600000000005,47.716 Q48.284,17.374399999999998 78,18.0 Q107.71600000000001,17.374399999999998 108.6544,47.716 Q99.896,36.768 88.94800000000001,34.2656 Q81.128,39.896 74.872,33.64 Q56.104,35.204 47.345600000000005,47.716 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><path d=\"M76.436,18.625600000000002 Q81.128,8.616 87.384,11.118400000000001\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><ellipse cx=\"66.1136\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"67.20840000000001\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"65.1752\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><ellipse cx=\"89.8864\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"90.9812\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"88.948\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><path d=\"M73.30799999999999,62.4176 Q78,68.6736 82.69200000000001,62.4176 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"58.6064\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"97.39359999999999\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"78\" cy=\"58.0384\" rx=\"1.2512\" ry=\"0.9384\" fill=\"#E8A48C\"/><path d=\"M130.484,104.1336 L130.484,116\" stroke=\"#3D405B\" stroke-width=\"3\" stroke-dasharray=\"2 7\" stroke-linecap=\"round\" opacity=\".6\"/><circle cx=\"130.484\" cy=\"152\" r=\"30\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"130.484\" cy=\"152\" r=\"30\" fill=\"#FFFFFF\"/><clipPath id=\"c13015230\"><circle cx=\"130.484\" cy=\"152\" r=\"30\"/></clipPath><g clip-path=\"url(#c13015230)\"><path d=\"M125.98400000000001,116.0 Q101.98400000000001,152 125.98400000000001,188.0 L91.48400000000001,188.0 L91.48400000000001,116.0 Z\" fill=\"#E07A5F\"/><path d=\"M134.984,116.0 Q158.984,152 134.984,188.0 L169.484,188.0 L169.484,116.0 Z\" fill=\"#73A580\"/><path d=\"M125.98400000000001,116.0 Q101.98400000000001,152 125.98400000000001,188.0\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M134.984,116.0 Q158.984,152 134.984,188.0\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"130.484\" cy=\"152\" r=\"30\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"119.98400000000001\" cy=\"137.0\" rx=\"4.8\" ry=\"2.6999999999999997\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 119.98400000000001 137.0)\"/><path d=\"M94.48400000000001,194 Q112.48400000000001,188 130.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M130.484,194 Q148.484,188 166.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/></svg>"}, {"kind": "sent", "num": "4", "id": "s4", "simp": "小丽在拍小球。", "trad": "小麗在拍小球。", "pinyin": "Xiǎolì zài pāi xiǎo qiú.", "en": "Xiaoli is bouncing a small ball.", "tint": "#EAF0F8", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M62.36,74.9296 L93.64,74.9296 L104.588,107.77359999999999 L51.412,107.77359999999999 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"63.298399999999994\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"67.3648\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#6D718C\"/><rect x=\"83.3176\" y=\"103.77359999999999\" width=\"9.384\" height=\"17.204\" rx=\"3.7536\" fill=\"#FDE3CF\"/><ellipse cx=\"88.6352\" cy=\"122.9776\" rx=\"7.5072\" ry=\"3.7536\" fill=\"#6D718C\"/><rect x=\"60.796\" y=\"78.0576\" width=\"26.03766439909694\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(118.72032679786948 60.796 81.8112)\" fill=\"#E07A5F\"/><rect x=\"95.20400000000001\" y=\"78.0576\" width=\"32.93919157720784\" height=\"7.5072\" rx=\"3.7536\" transform=\"rotate(18.262889942194132 95.20400000000001 81.8112)\" fill=\"#E07A5F\"/><circle cx=\"48.284\" cy=\"104.6456\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"126.48400000000001\" cy=\"92.1336\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><path d=\"M62.36,74.9296 L93.64,74.9296 L104.588,107.77359999999999 L51.412,107.77359999999999 Z\" fill=\"#E07A5F\"/></g><g><ellipse cx=\"45.156\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"110.844\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"45.156\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#4A3B3B\"/><ellipse cx=\"110.844\" cy=\"53.972\" rx=\"9.384\" ry=\"13.1376\" fill=\"#4A3B3B\"/><circle cx=\"48.284\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"107.71600000000001\" cy=\"55.536\" r=\"5.3176000000000005\" fill=\"#FDE3CF\"/><circle cx=\"78\" cy=\"49.28\" r=\"31.28\" fill=\"#FDE3CF\"/></g><path d=\"M47.345600000000005,50.844 Q46.72,17.374399999999998 78,18.0 Q109.28,17.374399999999998 108.6544,50.844 Q101.46000000000001,38.332 84.256,36.1424 Q78,43.024 73.30799999999999,35.204 Q54.54,38.332 47.345600000000005,50.844 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><circle cx=\"49.848\" cy=\"38.332\" r=\"4.066400000000001\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><circle cx=\"106.152\" cy=\"38.332\" r=\"4.066400000000001\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><ellipse cx=\"66.1136\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"67.20840000000001\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"65.1752\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><ellipse cx=\"89.8864\" cy=\"53.0336\" rx=\"3.128\" ry=\"4.379200000000001\" fill=\"#3D405B\"/><circle cx=\"90.9812\" cy=\"51.3132\" r=\"1.2512\" fill=\"#fff\"/><circle cx=\"88.948\" cy=\"54.5976\" r=\"0.6256\" fill=\"#fff\"/><path d=\"M73.30799999999999,62.4176 Q78,68.6736 82.69200000000001,62.4176 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"58.6064\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"97.39359999999999\" cy=\"60.540800000000004\" rx=\"4.066400000000001\" ry=\"2.5024\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"78\" cy=\"58.0384\" rx=\"1.2512\" ry=\"0.9384\" fill=\"#E8A48C\"/><path d=\"M130.484,104.1336 L130.484,148\" stroke=\"#3D405B\" stroke-width=\"3\" stroke-dasharray=\"2 7\" stroke-linecap=\"round\" opacity=\".6\"/><circle cx=\"130.484\" cy=\"168\" r=\"14\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"130.484\" cy=\"168\" r=\"14\" fill=\"#FFFFFF\"/><clipPath id=\"c13016814\"><circle cx=\"130.484\" cy=\"168\" r=\"14\"/></clipPath><g clip-path=\"url(#c13016814)\"><path d=\"M128.38400000000001,151.2 Q117.18400000000001,168 128.38400000000001,184.8 L112.284,184.8 L112.284,151.2 Z\" fill=\"#E07A5F\"/><path d=\"M132.584,151.2 Q143.78400000000002,168 132.584,184.8 L148.684,184.8 L148.684,151.2 Z\" fill=\"#73A580\"/><path d=\"M128.38400000000001,151.2 Q117.18400000000001,168 128.38400000000001,184.8\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M132.584,151.2 Q143.78400000000002,168 132.584,184.8\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"130.484\" cy=\"168\" r=\"14\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"125.584\" cy=\"161.0\" rx=\"2.24\" ry=\"1.26\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 125.584 161.0)\"/><path d=\"M110.48400000000001,194 Q120.48400000000001,188 130.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M130.484,194 Q140.484,188 150.484,194\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/></svg>"}, {"kind": "sent", "num": "5", "id": "s5", "simp": "小明笑了。", "trad": "小明笑了。", "pinyin": "Xiǎomíng xiào le.", "en": "Xiaoming laughed.", "tint": "#FEF8EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><circle cx=\"41.1\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"158.9\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"108\" r=\"62\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"41.1\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#FDE3CF\"/><circle cx=\"158.9\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#FDE3CF\"/><circle cx=\"100\" cy=\"108\" r=\"62\" fill=\"#FDE3CF\"/></g><path d=\"M39.24,104.9 Q41.1,44.76 100,46.0 Q158.9,44.76 160.76,104.9 Q143.4,83.2 121.7,78.24000000000001 Q106.2,89.4 93.8,77.0 Q56.6,80.1 39.24,104.9 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><path d=\"M96.9,47.24 Q106.2,27.39999999999999 118.6,32.36\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><path d=\"M68.38,117.3 Q76.44,105.52 84.5,117.3\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M115.5,117.3 Q123.56,105.52 131.62,117.3\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M86.36,130.94 Q100,130.94 113.64,130.94 Q112.4,151.4 100,151.4 Q87.6,151.4 86.36,130.94 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M92.56,146.44 Q100,140.23999999999998 107.44,146.44 Q100,150.78 92.56,146.44Z\" fill=\"#F08C84\"/><ellipse cx=\"61.56\" cy=\"130.32\" rx=\"8.06\" ry=\"4.96\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"138.44\" cy=\"130.32\" rx=\"8.06\" ry=\"4.96\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"100\" cy=\"125.36\" rx=\"2.48\" ry=\"1.8599999999999999\" fill=\"#E8A48C\"/><path d=\"M28,31 L30.7,37.3 L37,40 L30.7,42.7 L28,49 L25.3,42.7 L19,40 L25.3,37.3Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M172,41 L174.1,45.9 L179,48 L174.1,50.1 L172,55 L169.9,50.1 L165,48 L169.9,45.9Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M170,154 L171.8,158.2 L176,160 L171.8,161.8 L170,166 L168.2,161.8 L164,160 L168.2,158.2Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"}, {"kind": "sent", "num": "6", "id": "s6", "simp": "小丽也笑了。", "trad": "小麗也笑了。", "pinyin": "Xiǎolì yě xiào le.", "en": "Xiaoli laughed too.", "tint": "#EBF4EE", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><ellipse cx=\"34.89999999999999\" cy=\"117.3\" rx=\"18.599999999999998\" ry=\"26.04\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"165.10000000000002\" cy=\"117.3\" rx=\"18.599999999999998\" ry=\"26.04\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"41.1\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"158.9\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"108\" r=\"62\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"34.89999999999999\" cy=\"117.3\" rx=\"18.599999999999998\" ry=\"26.04\" fill=\"#4A3B3B\"/><ellipse cx=\"165.10000000000002\" cy=\"117.3\" rx=\"18.599999999999998\" ry=\"26.04\" fill=\"#4A3B3B\"/><circle cx=\"41.1\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#FDE3CF\"/><circle cx=\"158.9\" cy=\"120.4\" r=\"10.540000000000001\" fill=\"#FDE3CF\"/><circle cx=\"100\" cy=\"108\" r=\"62\" fill=\"#FDE3CF\"/></g><path d=\"M39.24,111.1 Q38.0,44.76 100,46.0 Q162.0,44.76 160.76,111.1 Q146.5,86.3 112.4,81.96000000000001 Q100,95.6 90.7,80.1 Q53.5,86.3 39.24,111.1 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><circle cx=\"44.199999999999996\" cy=\"86.3\" r=\"8.06\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><circle cx=\"155.8\" cy=\"86.3\" r=\"8.06\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><path d=\"M68.38,117.3 Q76.44,105.52 84.5,117.3\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M115.5,117.3 Q123.56,105.52 131.62,117.3\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M86.36,130.94 Q100,130.94 113.64,130.94 Q112.4,151.4 100,151.4 Q87.6,151.4 86.36,130.94 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M92.56,146.44 Q100,140.23999999999998 107.44,146.44 Q100,150.78 92.56,146.44Z\" fill=\"#F08C84\"/><ellipse cx=\"61.56\" cy=\"130.32\" rx=\"8.06\" ry=\"4.96\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"138.44\" cy=\"130.32\" rx=\"8.06\" ry=\"4.96\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"100\" cy=\"125.36\" rx=\"2.48\" ry=\"1.8599999999999999\" fill=\"#E8A48C\"/><path d=\"M28,31 L30.7,37.3 L37,40 L30.7,42.7 L28,49 L25.3,42.7 L19,40 L25.3,37.3Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M172,41 L174.1,45.9 L179,48 L174.1,50.1 L172,55 L169.9,50.1 L165,48 L169.9,45.9Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><path d=\"M170,154 L171.8,158.2 L176,160 L171.8,161.8 L170,166 L168.2,161.8 L164,160 L168.2,158.2Z\" fill=\"#F2CC8F\" stroke=\"#3D405B\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"}, {"kind": "sent", "num": "7", "id": "s7", "simp": "小丽拍手笑了。", "trad": "小麗拍手笑了。", "pinyin": "Xiǎolì pāi shǒu xiào le.", "en": "Xiaoli clapped and laughed.", "tint": "#FDF0EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"81.623\" y=\"116.21699999999997\" width=\"11.729999999999999\" height=\"21.505\" rx=\"4.691999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"86.706\" cy=\"139.72199999999998\" rx=\"9.383999999999999\" ry=\"4.691999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"106.647\" y=\"116.21699999999997\" width=\"11.729999999999999\" height=\"21.505\" rx=\"4.691999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"113.294\" cy=\"139.72199999999998\" rx=\"9.383999999999999\" ry=\"4.691999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M80.45,79.16199999999998 L119.55,79.16199999999998 L133.23499999999999,120.21699999999997 L66.76500000000001,120.21699999999997 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"81.623\" y=\"116.21699999999997\" width=\"11.729999999999999\" height=\"21.505\" rx=\"4.691999999999999\" fill=\"#FDE3CF\"/><ellipse cx=\"86.706\" cy=\"139.72199999999998\" rx=\"9.383999999999999\" ry=\"4.691999999999999\" fill=\"#6D718C\"/><rect x=\"106.647\" y=\"116.21699999999997\" width=\"11.729999999999999\" height=\"21.505\" rx=\"4.691999999999999\" fill=\"#FDE3CF\"/><ellipse cx=\"113.294\" cy=\"139.72199999999998\" rx=\"9.383999999999999\" ry=\"4.691999999999999\" fill=\"#6D718C\"/><path d=\"M80.45,79.16199999999998 L119.55,79.16199999999998 L133.23499999999999,120.21699999999997 L66.76500000000001,120.21699999999997 Z\" fill=\"#E07A5F\"/></g><g><ellipse cx=\"58.94500000000001\" cy=\"52.964999999999996\" rx=\"11.729999999999999\" ry=\"16.421999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"141.055\" cy=\"52.964999999999996\" rx=\"11.729999999999999\" ry=\"16.421999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"62.855000000000004\" cy=\"54.919999999999995\" r=\"6.646999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"137.14499999999998\" cy=\"54.919999999999995\" r=\"6.646999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"47.099999999999994\" r=\"39.099999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"58.94500000000001\" cy=\"52.964999999999996\" rx=\"11.729999999999999\" ry=\"16.421999999999997\" fill=\"#4A3B3B\"/><ellipse cx=\"141.055\" cy=\"52.964999999999996\" rx=\"11.729999999999999\" ry=\"16.421999999999997\" fill=\"#4A3B3B\"/><circle cx=\"62.855000000000004\" cy=\"54.919999999999995\" r=\"6.646999999999999\" fill=\"#FDE3CF\"/><circle cx=\"137.14499999999998\" cy=\"54.919999999999995\" r=\"6.646999999999999\" fill=\"#FDE3CF\"/><circle cx=\"100\" cy=\"47.099999999999994\" r=\"39.099999999999994\" fill=\"#FDE3CF\"/></g><path d=\"M61.68200000000001,49.05499999999999 Q60.900000000000006,7.217999999999996 100,8.0 Q139.1,7.217999999999996 138.31799999999998,49.05499999999999 Q129.325,33.415 107.82,30.677999999999997 Q100,39.279999999999994 94.135,29.504999999999995 Q70.67500000000001,33.415 61.68200000000001,49.05499999999999 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><circle cx=\"64.81\" cy=\"33.415\" r=\"5.082999999999999\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><circle cx=\"135.19\" cy=\"33.415\" r=\"5.082999999999999\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><path d=\"M80.059,52.964999999999996 Q85.142,45.535999999999994 90.225,52.964999999999996\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M109.775,52.964999999999996 Q114.858,45.535999999999994 119.941,52.964999999999996\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M91.398,61.56699999999999 Q100,61.56699999999999 108.602,61.56699999999999 Q107.82,74.46999999999998 100,74.46999999999998 Q92.18,74.46999999999998 91.398,61.56699999999999 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M95.308,71.34199999999998 Q100,67.43199999999999 104.692,71.34199999999998 Q100,74.079 95.308,71.34199999999998Z\" fill=\"#F08C84\"/><ellipse cx=\"75.75800000000001\" cy=\"61.17599999999999\" rx=\"5.082999999999999\" ry=\"3.1279999999999997\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"124.24199999999999\" cy=\"61.17599999999999\" rx=\"5.082999999999999\" ry=\"3.1279999999999997\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"100\" cy=\"58.047999999999995\" rx=\"1.5639999999999998\" ry=\"1.1729999999999998\" fill=\"#E8A48C\"/><g><rect x=\"78.495\" y=\"83.07199999999999\" width=\"18.72314431392334\" height=\"9.383999999999999\" rx=\"4.691999999999999\" transform=\"rotate(28.705952543401082 78.495 87.76399999999998)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"121.505\" y=\"83.07199999999999\" width=\"18.72314431392334\" height=\"9.383999999999999\" rx=\"4.691999999999999\" transform=\"rotate(151.29404745659892 121.505 87.76399999999998)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"94.917\" cy=\"96.75699999999998\" r=\"6.646999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"105.083\" cy=\"96.75699999999998\" r=\"6.646999999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"78.495\" y=\"83.07199999999999\" width=\"18.72314431392334\" height=\"9.383999999999999\" rx=\"4.691999999999999\" transform=\"rotate(28.705952543401082 78.495 87.76399999999998)\" fill=\"#E07A5F\"/><rect x=\"121.505\" y=\"83.07199999999999\" width=\"18.72314431392334\" height=\"9.383999999999999\" rx=\"4.691999999999999\" transform=\"rotate(151.29404745659892 121.505 87.76399999999998)\" fill=\"#E07A5F\"/><circle cx=\"94.917\" cy=\"96.75699999999998\" r=\"6.646999999999999\" fill=\"#FDE3CF\"/><circle cx=\"105.083\" cy=\"96.75699999999998\" r=\"6.646999999999999\" fill=\"#FDE3CF\"/></g><path d=\"M89.85716171822321,71.00561311112037 L84.78574257733483,60.12991966668058\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M80.34035093706419,78.99116552757488 L70.5105264055963,72.10824829136232\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M119.6596490629358,78.99116552757488 L129.4894735944037,72.10824829136232\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/><path d=\"M110.14283828177679,71.00561311112038 L115.21425742266518,60.12991966668058\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linecap=\"round\"/></svg>"}, {"kind": "sent", "num": "8", "id": "s8", "simp": "小明一手拍大球，一手拍小球。", "trad": "小明一手拍大球，一手拍小球。", "pinyin": "Xiǎomíng yì shǒu pāi dà qiú, yì shǒu pāi xiǎo qiú.", "en": "Xiaoming bounces a big ball with one hand and a small ball with the other.", "tint": "#EAF0F8", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"85.9376\" y=\"97.87040000000002\" width=\"8.976\" height=\"16.456000000000003\" rx=\"3.5904000000000003\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"89.8272\" cy=\"116.32640000000002\" rx=\"7.1808000000000005\" ry=\"3.5904000000000003\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"105.0864\" y=\"97.87040000000002\" width=\"8.976\" height=\"16.456000000000003\" rx=\"3.5904000000000003\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"110.1728\" cy=\"116.32640000000002\" rx=\"7.1808000000000005\" ry=\"3.5904000000000003\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"83.544\" y=\"73.44640000000001\" width=\"31.507052812981414\" height=\"7.1808000000000005\" rx=\"3.5904000000000003\" transform=\"rotate(161.7371100578059 83.544 77.03680000000001)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"116.456\" y=\"73.44640000000001\" width=\"31.507052812981414\" height=\"7.1808000000000005\" rx=\"3.5904000000000003\" transform=\"rotate(18.26288994219412 116.456 77.03680000000001)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"53.623999999999995\" cy=\"86.91040000000001\" r=\"5.0864\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"146.376\" cy=\"86.91040000000001\" r=\"5.0864\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"84.666\" y=\"70.4544\" width=\"30.668000000000003\" height=\"23.562000000000005\" rx=\"7.48\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"84.666\" y=\"89.93232\" width=\"30.668000000000003\" height=\"12.566400000000002\" rx=\"3.5904000000000003\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"85.9376\" y=\"97.87040000000002\" width=\"8.976\" height=\"16.456000000000003\" rx=\"3.5904000000000003\" fill=\"#FDE3CF\"/><ellipse cx=\"89.8272\" cy=\"116.32640000000002\" rx=\"7.1808000000000005\" ry=\"3.5904000000000003\" fill=\"#3D405B\"/><rect x=\"105.0864\" y=\"97.87040000000002\" width=\"8.976\" height=\"16.456000000000003\" rx=\"3.5904000000000003\" fill=\"#FDE3CF\"/><ellipse cx=\"110.1728\" cy=\"116.32640000000002\" rx=\"7.1808000000000005\" ry=\"3.5904000000000003\" fill=\"#3D405B\"/><rect x=\"83.544\" y=\"73.44640000000001\" width=\"31.507052812981414\" height=\"7.1808000000000005\" rx=\"3.5904000000000003\" transform=\"rotate(161.7371100578059 83.544 77.03680000000001)\" fill=\"#73A580\"/><rect x=\"116.456\" y=\"73.44640000000001\" width=\"31.507052812981414\" height=\"7.1808000000000005\" rx=\"3.5904000000000003\" transform=\"rotate(18.26288994219412 116.456 77.03680000000001)\" fill=\"#73A580\"/><circle cx=\"53.623999999999995\" cy=\"86.91040000000001\" r=\"5.0864\" fill=\"#FDE3CF\"/><circle cx=\"146.376\" cy=\"86.91040000000001\" r=\"5.0864\" fill=\"#FDE3CF\"/><rect x=\"84.666\" y=\"70.4544\" width=\"30.668000000000003\" height=\"23.562000000000005\" rx=\"7.48\" fill=\"#73A580\"/><rect x=\"84.666\" y=\"89.93232\" width=\"30.668000000000003\" height=\"12.566400000000002\" rx=\"3.5904000000000003\" fill=\"#7FA7D6\"/></g><g><circle cx=\"71.576\" cy=\"51.904\" r=\"5.0864\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"128.424\" cy=\"51.904\" r=\"5.0864\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100\" cy=\"45.92\" r=\"29.92\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"71.576\" cy=\"51.904\" r=\"5.0864\" fill=\"#FDE3CF\"/><circle cx=\"128.424\" cy=\"51.904\" r=\"5.0864\" fill=\"#FDE3CF\"/><circle cx=\"100\" cy=\"45.92\" r=\"29.92\" fill=\"#FDE3CF\"/></g><path d=\"M70.6784,44.424 Q71.576,15.401599999999998 100,16.0 Q128.424,15.401599999999998 129.3216,44.424 Q120.944,33.952 110.472,31.5584 Q102.992,36.944 97.008,30.96 Q79.056,32.456 70.6784,44.424 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><path d=\"M98.504,16.5984 Q102.992,7.024000000000001 108.976,9.4176\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><ellipse cx=\"88.6304\" cy=\"49.510400000000004\" rx=\"2.9920000000000004\" ry=\"4.1888000000000005\" fill=\"#3D405B\"/><circle cx=\"89.6776\" cy=\"47.8648\" r=\"1.1968\" fill=\"#fff\"/><circle cx=\"87.7328\" cy=\"51.006400000000006\" r=\"0.5984\" fill=\"#fff\"/><ellipse cx=\"111.3696\" cy=\"49.510400000000004\" rx=\"2.9920000000000004\" ry=\"4.1888000000000005\" fill=\"#3D405B\"/><circle cx=\"112.41680000000001\" cy=\"47.8648\" r=\"1.1968\" fill=\"#fff\"/><circle cx=\"110.47200000000001\" cy=\"51.006400000000006\" r=\"0.5984\" fill=\"#fff\"/><path d=\"M95.512,58.4864 Q100,64.4704 104.488,58.4864 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"81.4496\" cy=\"56.6912\" rx=\"3.8896\" ry=\"2.3936\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"118.5504\" cy=\"56.6912\" rx=\"3.8896\" ry=\"2.3936\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"100\" cy=\"54.2976\" rx=\"1.1968\" ry=\"0.8976000000000001\" fill=\"#E8A48C\"/><circle cx=\"53.623999999999995\" cy=\"152\" r=\"28\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"53.623999999999995\" cy=\"152\" r=\"28\" fill=\"#FFFFFF\"/><clipPath id=\"c5315228\"><circle cx=\"53.623999999999995\" cy=\"152\" r=\"28\"/></clipPath><g clip-path=\"url(#c5315228)\"><path d=\"M49.42399999999999,118.4 Q27.023999999999997,152 49.42399999999999,185.6 L17.223999999999997,185.6 L17.223999999999997,118.4 Z\" fill=\"#E07A5F\"/><path d=\"M57.824,118.4 Q80.22399999999999,152 57.824,185.6 L90.024,185.6 L90.024,118.4 Z\" fill=\"#73A580\"/><path d=\"M49.42399999999999,118.4 Q27.023999999999997,152 49.42399999999999,185.6\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M57.824,118.4 Q80.22399999999999,152 57.824,185.6\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"53.623999999999995\" cy=\"152\" r=\"28\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"43.824\" cy=\"138.0\" rx=\"4.48\" ry=\"2.52\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 43.824 138.0)\"/><circle cx=\"146.376\" cy=\"167\" r=\"13\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\"/><circle cx=\"146.376\" cy=\"167\" r=\"13\" fill=\"#FFFFFF\"/><clipPath id=\"c14616713\"><circle cx=\"146.376\" cy=\"167\" r=\"13\"/></clipPath><g clip-path=\"url(#c14616713)\"><path d=\"M144.42600000000002,151.4 Q134.026,167 144.42600000000002,182.6 L129.476,182.6 L129.476,151.4 Z\" fill=\"#E07A5F\"/><path d=\"M148.326,151.4 Q158.726,167 148.326,182.6 L163.276,182.6 L163.276,151.4 Z\" fill=\"#73A580\"/><path d=\"M144.42600000000002,151.4 Q134.026,167 144.42600000000002,182.6\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/><path d=\"M148.326,151.4 Q158.726,167 148.326,182.6\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"3\"/></g><circle cx=\"146.376\" cy=\"167\" r=\"13\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\"/><ellipse cx=\"141.826\" cy=\"160.5\" rx=\"2.08\" ry=\"1.17\" fill=\"#FFFFFF\" opacity=\".9\" transform=\"rotate(-35 141.826 160.5)\"/><path d=\"M23.623999999999995,192 Q38.623999999999995,186 53.623999999999995,192\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M53.623999999999995,192 Q68.624,186 83.624,192\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M128.376,192 Q137.376,186 146.376,192\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/><path d=\"M146.376,192 Q155.376,186 164.376,192\" stroke=\"#3D405B\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\" opacity=\".55\"/></svg>"}];
+
+        let currentScript = 'simp';
+        let currentSpeed = 0.92;
+        let isPlayingAll = false;
+        let playAllTimer = null;
+        let currentAudio = null;
+
+        // Detect restricted in-app browsers (WeChat, Instagram, TikTok, FB)
+        function checkInAppBrowser() {
+            const ua = navigator.userAgent || '';
+            if (/MicroMessenger|Instagram|BytedanceWebview|TikTok|FBAN|FBAV/i.test(ua)) {
+                document.getElementById('inapp-tip').classList.remove('hidden');
+            }
+        }
+
+        // Select the most natural Mandarin voice available on the user's phone/computer
+        function pickBestMandarinVoice(langPrefix) {
+            if (!('speechSynthesis' in window)) return null;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (!voices.length) return null;
+
+            const matching = voices.filter(v =>
+                v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(langPrefix.toLowerCase())
+            );
+            if (!matching.length) return null;
+
+            const preferredNames = ['tingting', 'xiaoxiao', 'meijia', 'google 普通话', 'google 國語', 'sin-ji', 'yaoyao', 'huihui'];
+            for (const keyword of preferredNames) {
+                const found = matching.find(v => v.name.toLowerCase().includes(keyword));
+                if (found) return found;
+            }
+            return matching[0];
+        }
+
+        // Speak a single Mandarin word and highlight its poster card
+        function speakWord(itemId, onFinished) {
+            const item = BODY_ITEMS.find(w => w.id === itemId);
+            if (!item) return;
+
+            const textToSpeak = currentScript === 'simp' ? item.simp : item.trad;
+            const langCode = currentScript === 'simp' ? 'zh-CN' : 'zh-TW';
+
+            // Highlight active card
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const cardEl = document.getElementById(`card-${item.id}`);
+            if (cardEl) {
+                cardEl.classList.add('is-playing');
+                if (isPlayingAll) {
+                    cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            }
+
+            const done = () => {
+                if (cardEl) cardEl.classList.remove('is-playing');
+                if (typeof onFinished === 'function') onFinished();
+            };
+
+            // Optional: play your own recording first
+            if (USE_RECORDINGS) {
+                if (currentAudio) { currentAudio.pause(); }
+                currentAudio = new Audio(`audio/${item.id}.mp3`);
+                currentAudio.playbackRate = currentSpeed > 0.75 ? 1 : 0.75;
+                currentAudio.onended = done;
+                currentAudio.onerror = () => speakWithVoice(textToSpeak, langCode, done);
+                currentAudio.play().catch(() => speakWithVoice(textToSpeak, langCode, done));
+                return;
+            }
+            speakWithVoice(textToSpeak, langCode, done);
+        }
+
+        function speakWithVoice(textToSpeak, langCode, done) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = langCode;
+                utterance.rate = currentSpeed;
+                utterance.pitch = 1.06;
+
+                const bestVoice = pickBestMandarinVoice(langCode);
+                if (bestVoice) {
+                    utterance.voice = bestVoice;
+                }
+
+                utterance.onend = done;
+                utterance.onerror = done;
+
+                window.speechSynthesis.speak(utterance);
+            } else {
+                setTimeout(done, 900);
+            }
+        }
+
+        // Handle user tapping an individual poster card
+        function handleCardTap(itemId) {
+            stopPlayAll();
+            speakWord(itemId);
+        }
+
+        // Play all words sequentially
+        function togglePlayAll() {
+            if (isPlayingAll) {
+                stopPlayAll();
+                return;
+            }
+
+            isPlayingAll = true;
+            const btn = document.getElementById('btn-play-all');
+            btn.textContent = '⏹ Stop';
+            btn.classList.remove('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+            btn.classList.add('bg-[#3D405B]');
+
+            let index = 0;
+            function playNext() {
+                if (!isPlayingAll || index >= BODY_ITEMS.length) {
+                    stopPlayAll();
+                    return;
+                }
+                const currentItem = BODY_ITEMS[index];
+                index++;
+                speakWord(currentItem.id, () => {
+                    if (isPlayingAll) {
+                        playAllTimer = setTimeout(playNext, 550);
+                    }
+                });
+            }
+
+            playNext();
+        }
+
+        function stopPlayAll() {
+            isPlayingAll = false;
+            clearTimeout(playAllTimer);
+            if (currentAudio) { currentAudio.pause(); }
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const btn = document.getElementById('btn-play-all');
+            if (btn) {
+                btn.textContent = '▶️ Play All';
+                btn.classList.add('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+                btn.classList.remove('bg-[#3D405B]');
+            }
+        }
+
+        // Switch Simplified / Traditional Chinese
+        function setScript(script) {
+            stopPlayAll();
+            currentScript = script;
+
+            document.getElementById('btn-simp').className = script === 'simp'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-trad').className = script === 'trad'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('poster-title-zh').textContent = '(拍球)';
+            renderPosterCards();
+        }
+
+        // Switch Normal / Slow Audio Rate
+        function setSpeed(rate) {
+            currentSpeed = rate;
+            const isNormal = rate > 0.75;
+
+            document.getElementById('btn-normal').className = isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-slow').className = !isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+        }
+
+        // Render all Illustrated Poster Cards
+        function renderPosterCards() {
+            const container = document.getElementById('poster-cards-container');
+            container.innerHTML = BODY_ITEMS.map((item, idx) => {
+                const head = idx === 0 ? `<div class="pt-1 text-xs font-black uppercase tracking-wider text-[#52826B]">&#x270F;&#xFE0F; 12 Characters</div>` : (item.id === 's1' ? `<div class="pt-4 text-xs font-black uppercase tracking-wider text-[#52826B]">&#x1F4D6; 8 Sentences &bull; Read &amp; Build</div>` : '');
+                const isSent = item.kind === 'sent';
+                const pic = isSent ? item.svg : `<span class="kai-font text-[34px] text-[#3D405B] leading-none">${currentScript === 'simp' ? item.simp : item.trad}</span>`;
+                const zhChar = currentScript === 'simp' ? item.simp : item.trad;
+                return head + `
+                    <button type="button" id="card-${item.id}" onclick="handleCardTap('${item.id}')"
+                        class="vocab-card w-full bg-white hover:bg-[#FCF2EF]/50 border-2 border-[#E6DFD3] rounded-2xl p-2.5 sm:p-3 flex items-center justify-between gap-3 text-left shadow-2xs cursor-pointer">
+
+                        <!-- Left: Number Pill + Round Pastel Illustration -->
+                        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center rounded-full border border-[#E6DFD3]" style="background-color: ${item.tint};">
+                            ${pic}
+                            <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-[#3D405B] text-white text-[10px] font-black flex items-center justify-center shadow-2xs">
+                                ${item.num}
+                            </span>
+                        </div>
+
+                        <!-- Middle: Chinese Character + Parent Pinyin + English -->
+                        <div class="flex-1 min-w-0">
+                            <div class="kai-font ${isSent ? 'text-[21px] leading-snug' : 'text-3xl sm:text-[34px] leading-none'} font-black text-[#3D405B]">
+                                ${zhChar}
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs sm:text-[13px] font-extrabold">
+                                ${isSent ? `<span class="text-[#E07A5F] w-full">${item.pinyin}</span><span class="text-[#6D718C] w-full font-bold">${item.en}</span>` : `<span class="text-[#E07A5F]">${item.pinyin}</span><span class="text-[#D8CFC0]">•</span><span class="text-[#6D718C]">${item.en}</span>`}
+                            </div>
+                        </div>
+
+                        <!-- Right: Tactile Listen Pill with Animated Soundwaves -->
+                        <div class="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl font-extrabold text-xs text-[#3D405B] border border-[#E6DFD3]"
+                            style="background-color: ${item.tint};">
+                            <span>🔊</span>
+                            <div class="flex items-center gap-0.5 h-4 text-[#E07A5F]" aria-hidden="true">
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // Preload speech voices on mobile/desktop
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                window.speechSynthesis.getVoices();
+            };
+        }
+
+        // Basic anti-copy & right-click protection
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's'].includes(e.key.toLowerCase())) {
+                e.preventDefault();
+            }
+        });
+
+        checkInAppBrowser();
+        renderPosterCards();
+    </script>
+</body>
+</html>
