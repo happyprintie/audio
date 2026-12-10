@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Prevent search engines from indexing this private buyer companion link -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <title>Lesson 2: Look at the Flowers (&#x770B;&#x82B1;) &bull; Little Reader 100 Audio</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Child-Friendly Fonts + Authentic Kai-Style Chinese Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Noto+Sans+SC:wght@500;700;900&family=Noto+Sans+TC:wght@500;700;900&family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css">
+
+    <style>
+        :root {
+            --bg-cream: #FDFBF7;
+            --sage: #73A580;
+            --sage-deep: #52826B;
+            --sage-light: #EBF4EE;
+            --coral: #E07A5F;
+            --coral-deep: #C86449;
+            --coral-light: #FDF0EC;
+            --mustard: #F2CC8F;
+            --mustard-light: #FEF8EC;
+            --navy: #3D405B;
+            --slate: #6D718C;
+            --border-soft: #E6DFD3;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background-color: #EFEAE1;
+            color: var(--navy);
+            font-family: 'Nunito', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+
+        .font-display {
+            font-family: 'Fredoka', 'Noto Sans SC', 'Noto Sans TC', sans-serif;
+        }
+
+        .kai-font {
+            font-family: 'LXGW WenKai', 'KaiTi', 'STKaiti', 'BiauKai', 'Noto Sans SC', 'Noto Sans TC', serif;
+        }
+
+        /* Poster Frame Styling */
+        .poster-sheet {
+            background-color: var(--bg-cream);
+            background-image:
+                radial-gradient(circle at 0% 0%, rgba(115, 165, 128, 0.14) 0%, transparent 38%),
+                radial-gradient(circle at 100% 12%, rgba(224, 122, 95, 0.12) 0%, transparent 35%),
+                radial-gradient(circle at 50% 100%, rgba(242, 204, 143, 0.16) 0%, transparent 45%);
+        }
+
+        /* Active Playing Card State */
+        .vocab-card {
+            transition: transform 0.15s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+        .vocab-card:active {
+            transform: scale(0.985);
+        }
+        .vocab-card.is-playing {
+            border-color: var(--coral) !important;
+            background-color: var(--coral-light) !important;
+            box-shadow: 0 8px 20px rgba(224, 122, 95, 0.16);
+        }
+
+        /* Equalizer Soundwave Animation */
+        @keyframes eqBar {
+            0%, 100% { height: 6px; }
+            50% { height: 18px; }
+        }
+        .eq-bar {
+            width: 3px;
+            height: 6px;
+            border-radius: 9999px;
+            background-color: currentColor;
+        }
+        .is-playing .eq-bar:nth-child(1) { animation: eqBar 0.55s infinite ease-in-out 0.0s; }
+        .is-playing .eq-bar:nth-child(2) { animation: eqBar 0.55s infinite ease-in-out 0.18s; }
+        .is-playing .eq-bar:nth-child(3) { animation: eqBar 0.55s infinite ease-in-out 0.35s; }
+    </style>
+</head>
+<body class="min-h-screen py-0 sm:py-6 px-0 sm:px-4 flex justify-center">
+
+    <!-- Main Mobile Poster Container -->
+    <div class="poster-sheet w-full max-w-[480px] min-h-screen sm:min-h-0 sm:rounded-[36px] sm:border-4 sm:border-white sm:shadow-2xl overflow-hidden flex flex-col justify-between relative">
+
+        <!-- Decorative Inner Frame (Desktop/Tablet) -->
+        <div class="hidden sm:block absolute inset-3 border-2 border-[#73A580]/25 rounded-[26px] pointer-events-none"></div>
+
+        <!-- TOP STICKY POSTER HEADER -->
+        <header class="sticky top-0 z-30 bg-[#FDFBF7]/95 backdrop-blur-md border-b border-[#E6DFD3] px-4 pt-4 pb-3">
+            <!-- Top Pill & Chapter Tag -->
+            <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#EBF4EE] border border-[#73A580]/40 text-[#52826B] text-[11px] font-extrabold tracking-wide uppercase">
+                    &#x1F338; Little Reader 100
+                </span>
+                <span class="text-[11px] font-extrabold text-[#6D718C] bg-white px-2.5 py-0.5 rounded-full border border-[#E6DFD3]">
+                    Lesson 2 &bull; Audio Poster
+                </span>
+            </div>
+
+            <!-- Poster Main Title -->
+            <div class="mt-2 text-center">
+                <h1 class="font-display text-[26px] sm:text-[28px] font-bold text-[#3D405B] leading-tight">
+                    Look at the Flowers <span id="poster-title-zh" class="kai-font text-[#E07A5F]">(&#x770B;&#x82B1;)</span>
+                </h1>
+                <p class="text-xs font-bold text-[#6D718C] mt-0.5">
+                    Tap a character or a sentence to hear it
+                </p>
+            </div>
+
+            <!-- Interactive Controls Bar -->
+            <div class="flex items-center justify-between gap-1.5 mt-3">
+                <!-- Simplified / Traditional Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-simp" onclick="setScript('simp')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer">
+                        &#x7B80;&#x4F53;&#x4E2D;&#x6587;
+                    </button>
+                    <button type="button" id="btn-trad" onclick="setScript('trad')"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x7E41;&#x9AD4;&#x4E2D;&#x6587;
+                    </button>
+                </div>
+
+                <!-- Normal / Slow Speed Switch -->
+                <div class="flex bg-[#EFEAE1] p-1 rounded-xl flex-1">
+                    <button type="button" id="btn-normal" onclick="setSpeed(0.92)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer">
+                        &#x1F407; Normal
+                    </button>
+                    <button type="button" id="btn-slow" onclick="setSpeed(0.58)"
+                        class="flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer">
+                        &#x1F422; Slow
+                    </button>
+                </div>
+
+                <!-- Play All Words Button -->
+                <button type="button" id="btn-play-all" onclick="togglePlayAll()"
+                    class="py-2 px-3 rounded-xl text-[11px] font-black bg-[#E07A5F] hover:bg-[#C86449] text-white shadow-xs transition cursor-pointer shrink-0">
+                    &#x25B6;&#xFE0F; Play All
+                </button>
+            </div>
+        </header>
+
+        <!-- MAIN POSTER BODY -->
+        <main class="px-4 pt-3.5 pb-6 space-y-3 relative z-10">
+
+            <!-- In-App Browser Tip (Shown automatically in WeChat / Instagram / TikTok) -->
+            <div id="inapp-tip" class="hidden bg-[#FEF8EC] border-2 border-[#F2CC8F] rounded-2xl p-3 text-xs font-bold text-[#6E4E1B] leading-snug">
+                &#x1F4A1; <strong>No sound?</strong> Tap <strong>"&bull;&bull;&bull;"</strong> at the top-right and choose <strong>"Open in Safari / Chrome"</strong> so audio plays clearly!
+            </div>
+
+            <!-- Illustrated Audio Cards List -->
+            <div id="poster-cards-container" class="space-y-2.5"></div>
+
+            <!-- Compact 3-Step Parent Play Tip -->
+            <section class="mt-4 bg-white/90 border-2 border-dashed border-[#73A580]/55 rounded-2xl p-3.5 space-y-1.5">
+                <div class="text-xs font-black uppercase tracking-wider text-[#52826B] flex items-center gap-1.5">
+                    <span>&#x1F3B2;</span>
+                    <span>Quick Screen-Free Play Ideas</span>
+                </div>
+                <p class="text-xs font-bold text-[#3D405B] leading-relaxed">
+                    <strong>1. Tap &amp; Say:</strong> Tap a character, say it together, then find its flashcard!<br>
+                    <strong>2. Read &amp; Build:</strong> Tap a sentence. Your child points to each character, then builds it with the tiles (Pages 6&ndash;9).<br>
+                    <strong>3. Tracing Tip:</strong> On Pages 11&ndash;24, start at the <strong>orange dot</strong> and follow the arrow!
+                </p>
+            </section>
+
+        </main>
+
+        <!-- POSTER FOOTER -->
+        <footer class="px-4 py-4 border-t border-[#E6DFD3] bg-white/70 text-center space-y-1 relative z-10">
+            <div class="text-xs font-extrabold text-[#3D405B]">
+                &#x5C0F;&#x82B1;&#x5F00; &middot; &#x767E;&#x5B57;&#x5C0F;&#x8FBE;&#x4EBA; &bull; Blooming Set &middot; Little Reader 100 &bull; Lesson 2: &#x770B;&#x82B1;
+            </div>
+            <div class="text-[10.5px] font-bold text-[#6D718C]">
+                &copy; Happy Printie &bull; Personal Use Only &bull; Screen-Free Learning
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Set to true after adding your own recordings as audio/<id>.mp3 (e.g. audio/one.mp3)
+        const USE_RECORDINGS = true;
+
+        // Blooming Set Lesson 2: 14 characters + 8 sentences (same order as the PDF)
+        const BODY_ITEMS = [{"kind": "char", "num": "01", "id": "kan", "simp": "看", "trad": "看", "pinyin": "kàn", "en": "look, watch", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "02", "id": "hua", "simp": "花", "trad": "花", "pinyin": "huā", "en": "flower", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "03", "id": "bai", "simp": "白", "trad": "白", "pinyin": "bái", "en": "white", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "04", "id": "hong", "simp": "红", "trad": "紅", "pinyin": "hóng", "en": "red", "tint": "#EAF0F8", "svg": ""}, {"kind": "char", "num": "05", "id": "zhe", "simp": "这", "trad": "這", "pinyin": "zhè", "en": "this", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "06", "id": "shi", "simp": "是", "trad": "是", "pinyin": "shì", "en": "is, am, are", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "07", "id": "zhen", "simp": "真", "trad": "真", "pinyin": "zhēn", "en": "really", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "08", "id": "mei", "simp": "美", "trad": "美", "pinyin": "měi", "en": "pretty, beautiful", "tint": "#EAF0F8", "svg": ""}, {"kind": "char", "num": "09", "id": "shen", "simp": "什", "trad": "什", "pinyin": "shén", "en": "in 什么 (what)", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "10", "id": "me", "simp": "么", "trad": "麼", "pinyin": "me", "en": "in 什么 (what)", "tint": "#EBF4EE", "svg": ""}, {"kind": "char", "num": "11", "id": "shuo", "simp": "说", "trad": "說", "pinyin": "shuō", "en": "say", "tint": "#FDF0EC", "svg": ""}, {"kind": "char", "num": "12", "id": "bu", "simp": "不", "trad": "不", "pinyin": "bù", "en": "not, no", "tint": "#EAF0F8", "svg": ""}, {"kind": "char", "num": "13", "id": "hu", "simp": "蝴", "trad": "蝴", "pinyin": "hú", "en": "in 蝴蝶 (butterfly)", "tint": "#FEF8EC", "svg": ""}, {"kind": "char", "num": "14", "id": "die", "simp": "蝶", "trad": "蝶", "pinyin": "dié", "en": "in 蝴蝶 (butterfly)", "tint": "#EBF4EE", "svg": ""}, {"kind": "sent", "num": "1", "id": "s1", "simp": "小明看花。", "trad": "小明看花。", "pinyin": "Xiǎomíng kàn huā.", "en": "Xiaoming looks at the flowers.", "tint": "#FEF8EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"54.819\" y=\"118.701\" width=\"9.69\" height=\"17.765\" rx=\"3.8759999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"59.018\" cy=\"138.466\" rx=\"7.751999999999999\" ry=\"3.8759999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"75.491\" y=\"118.701\" width=\"9.69\" height=\"17.765\" rx=\"3.8759999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"80.982\" cy=\"138.466\" rx=\"7.751999999999999\" ry=\"3.8759999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"52.235\" y=\"92.01599999999999\" width=\"26.886718672980535\" height=\"7.751999999999999\" rx=\"3.8759999999999994\" transform=\"rotate(118.72032679786948 52.235 95.892)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"87.765\" y=\"92.01599999999999\" width=\"26.88671867298054\" height=\"7.751999999999999\" rx=\"3.8759999999999994\" transform=\"rotate(61.27967320213052 87.765 95.892)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"39.315000000000005\" cy=\"119.471\" r=\"5.491\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100.685\" cy=\"119.471\" r=\"5.491\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"53.446250000000006\" y=\"88.786\" width=\"33.107499999999995\" height=\"25.43625\" rx=\"8.075\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"53.446250000000006\" y=\"109.8133\" width=\"33.107499999999995\" height=\"13.566\" rx=\"3.8759999999999994\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"54.819\" y=\"118.701\" width=\"9.69\" height=\"17.765\" rx=\"3.8759999999999994\" fill=\"#FDE3CF\"/><ellipse cx=\"59.018\" cy=\"138.466\" rx=\"7.751999999999999\" ry=\"3.8759999999999994\" fill=\"#3D405B\"/><rect x=\"75.491\" y=\"118.701\" width=\"9.69\" height=\"17.765\" rx=\"3.8759999999999994\" fill=\"#FDE3CF\"/><ellipse cx=\"80.982\" cy=\"138.466\" rx=\"7.751999999999999\" ry=\"3.8759999999999994\" fill=\"#3D405B\"/><rect x=\"52.235\" y=\"92.01599999999999\" width=\"26.886718672980535\" height=\"7.751999999999999\" rx=\"3.8759999999999994\" transform=\"rotate(118.72032679786948 52.235 95.892)\" fill=\"#73A580\"/><rect x=\"87.765\" y=\"92.01599999999999\" width=\"26.88671867298054\" height=\"7.751999999999999\" rx=\"3.8759999999999994\" transform=\"rotate(61.27967320213052 87.765 95.892)\" fill=\"#73A580\"/><circle cx=\"39.315000000000005\" cy=\"119.471\" r=\"5.491\" fill=\"#FDE3CF\"/><circle cx=\"100.685\" cy=\"119.471\" r=\"5.491\" fill=\"#FDE3CF\"/><rect x=\"53.446250000000006\" y=\"88.786\" width=\"33.107499999999995\" height=\"25.43625\" rx=\"8.075\" fill=\"#73A580\"/><rect x=\"53.446250000000006\" y=\"109.8133\" width=\"33.107499999999995\" height=\"13.566\" rx=\"3.8759999999999994\" fill=\"#7FA7D6\"/></g><g><circle cx=\"39.315000000000005\" cy=\"68.75999999999999\" r=\"5.491\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100.685\" cy=\"68.75999999999999\" r=\"5.491\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"70\" cy=\"62.3\" r=\"32.3\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"39.315000000000005\" cy=\"68.75999999999999\" r=\"5.491\" fill=\"#FDE3CF\"/><circle cx=\"100.685\" cy=\"68.75999999999999\" r=\"5.491\" fill=\"#FDE3CF\"/><circle cx=\"70\" cy=\"62.3\" r=\"32.3\" fill=\"#FDE3CF\"/></g><path d=\"M38.346000000000004,60.684999999999995 Q39.315000000000005,29.354 70,30.0 Q100.685,29.354 101.654,60.684999999999995 Q92.61,49.379999999999995 81.30499999999999,46.796 Q73.23,52.61 66.77,46.15 Q47.39,47.765 38.346000000000004,60.684999999999995 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><path d=\"M68.385,30.646 Q73.23,20.310000000000002 79.69,22.894\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><ellipse cx=\"57.726\" cy=\"66.176\" rx=\"3.23\" ry=\"4.522\" fill=\"#3D405B\"/><circle cx=\"58.8565\" cy=\"64.3995\" r=\"1.2919999999999998\" fill=\"#fff\"/><circle cx=\"56.757\" cy=\"67.791\" r=\"0.6459999999999999\" fill=\"#fff\"/><ellipse cx=\"82.274\" cy=\"66.176\" rx=\"3.23\" ry=\"4.522\" fill=\"#3D405B\"/><circle cx=\"83.4045\" cy=\"64.3995\" r=\"1.2919999999999998\" fill=\"#fff\"/><circle cx=\"81.305\" cy=\"67.791\" r=\"0.6459999999999999\" fill=\"#fff\"/><path d=\"M65.155,75.866 Q70,82.326 74.845,75.866 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.2\" stroke-linejoin=\"round\"/><ellipse cx=\"49.974000000000004\" cy=\"73.928\" rx=\"4.199\" ry=\"2.5839999999999996\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"90.026\" cy=\"73.928\" rx=\"4.199\" ry=\"2.5839999999999996\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"70\" cy=\"71.344\" rx=\"1.2919999999999998\" ry=\"0.9689999999999999\" fill=\"#E8A48C\"/><path d=\"M160,125.0 L160,182\" stroke=\"#3D405B\" stroke-width=\"12.82\" stroke-linecap=\"round\"/><path d=\"M160,125.0 L160,182\" stroke=\"#73A580\" stroke-width=\"8.32\" stroke-linecap=\"round\"/><g><path d=\"M160,157.5 Q183.4,138.0 193.8,148.4 Q180.8,166.6 160,157.5 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M160,157.5 Q183.4,138.0 193.8,148.4 Q180.8,166.6 160,157.5 Z\" fill=\"#73A580\"/></g><g><circle cx=\"160.0\" cy=\"95.9\" r=\"13.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"175.3\" cy=\"107.0\" r=\"13.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"169.5\" cy=\"125.0\" r=\"13.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"150.5\" cy=\"125.0\" r=\"13.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"144.7\" cy=\"107.0\" r=\"13.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"160.0\" cy=\"95.9\" r=\"13.0\" fill=\"#E8604C\"/><circle cx=\"175.3\" cy=\"107.0\" r=\"13.0\" fill=\"#E8604C\"/><circle cx=\"169.5\" cy=\"125.0\" r=\"13.0\" fill=\"#E8604C\"/><circle cx=\"150.5\" cy=\"125.0\" r=\"13.0\" fill=\"#E8604C\"/><circle cx=\"144.7\" cy=\"107.0\" r=\"13.0\" fill=\"#E8604C\"/></g><circle cx=\"160\" cy=\"112\" r=\"9.36\" fill=\"#3D405B\"/><circle cx=\"160\" cy=\"112\" r=\"4.859999999999999\" fill=\"#F2CC8F\"/></svg>"}, {"kind": "sent", "num": "2", "id": "s2", "simp": "这是红花。", "trad": "這是紅花。", "pinyin": "Zhè shì hóng huā.", "en": "This is a red flower.", "tint": "#EBF4EE", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><path d=\"M100,101.0 L100,183\" stroke=\"#3D405B\" stroke-width=\"19.22\" stroke-linecap=\"round\"/><path d=\"M100,101.0 L100,183\" stroke=\"#73A580\" stroke-width=\"14.72\" stroke-linecap=\"round\"/><g><path d=\"M100,146.25 Q141.4,111.75 159.8,130.15 Q136.8,162.35 100,146.25 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M100,146.25 Q141.4,111.75 159.8,130.15 Q136.8,162.35 100,146.25 Z\" fill=\"#73A580\"/></g><g><circle cx=\"100.0\" cy=\"49.5\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"127.1\" cy=\"69.2\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"116.8\" cy=\"101.1\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"83.2\" cy=\"101.1\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"72.9\" cy=\"69.2\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100.0\" cy=\"49.5\" r=\"23.0\" fill=\"#E8604C\"/><circle cx=\"127.1\" cy=\"69.2\" r=\"23.0\" fill=\"#E8604C\"/><circle cx=\"116.8\" cy=\"101.1\" r=\"23.0\" fill=\"#E8604C\"/><circle cx=\"83.2\" cy=\"101.1\" r=\"23.0\" fill=\"#E8604C\"/><circle cx=\"72.9\" cy=\"69.2\" r=\"23.0\" fill=\"#E8604C\"/></g><circle cx=\"100\" cy=\"78\" r=\"16.56\" fill=\"#3D405B\"/><circle cx=\"100\" cy=\"78\" r=\"12.059999999999999\" fill=\"#F2CC8F\"/></svg>"}, {"kind": "sent", "num": "3", "id": "s3", "simp": "这是白花。", "trad": "這是白花。", "pinyin": "Zhè shì bái huā.", "en": "This is a white flower.", "tint": "#FDF0EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><path d=\"M100,101.0 L100,183\" stroke=\"#3D405B\" stroke-width=\"19.22\" stroke-linecap=\"round\"/><path d=\"M100,101.0 L100,183\" stroke=\"#73A580\" stroke-width=\"14.72\" stroke-linecap=\"round\"/><g><path d=\"M100,146.25 Q141.4,111.75 159.8,130.15 Q136.8,162.35 100,146.25 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M100,146.25 Q141.4,111.75 159.8,130.15 Q136.8,162.35 100,146.25 Z\" fill=\"#73A580\"/></g><g><circle cx=\"100.0\" cy=\"49.5\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"127.1\" cy=\"69.2\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"116.8\" cy=\"101.1\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"83.2\" cy=\"101.1\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"72.9\" cy=\"69.2\" r=\"23.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100.0\" cy=\"49.5\" r=\"23.0\" fill=\"#FFFFFF\"/><circle cx=\"127.1\" cy=\"69.2\" r=\"23.0\" fill=\"#FFFFFF\"/><circle cx=\"116.8\" cy=\"101.1\" r=\"23.0\" fill=\"#FFFFFF\"/><circle cx=\"83.2\" cy=\"101.1\" r=\"23.0\" fill=\"#FFFFFF\"/><circle cx=\"72.9\" cy=\"69.2\" r=\"23.0\" fill=\"#FFFFFF\"/></g><circle cx=\"100\" cy=\"78\" r=\"16.56\" fill=\"#3D405B\"/><circle cx=\"100\" cy=\"78\" r=\"12.059999999999999\" fill=\"#F2CC8F\"/></svg>"}, {"kind": "sent", "num": "4", "id": "s4", "simp": "红花真美，白花也真美。", "trad": "紅花真美，白花也真美。", "pinyin": "Hóng huā zhēn měi, bái huā yě zhēn měi.", "en": "The red flower is really pretty, and the white flower is really pretty too.", "tint": "#EAF0F8", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><path d=\"M62,99.0 L62,180\" stroke=\"#3D405B\" stroke-width=\"15.38\" stroke-linecap=\"round\"/><path d=\"M62,99.0 L62,180\" stroke=\"#73A580\" stroke-width=\"10.88\" stroke-linecap=\"round\"/><g><path d=\"M62,145.7 Q92.6,120.19999999999999 106.2,133.79999999999998 Q89.2,157.6 62,145.7 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M62,145.7 Q92.6,120.19999999999999 106.2,133.79999999999998 Q89.2,157.6 62,145.7 Z\" fill=\"#73A580\"/></g><g><circle cx=\"62.0\" cy=\"60.9\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"82.0\" cy=\"75.5\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"74.4\" cy=\"99.1\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"49.6\" cy=\"99.1\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"42.0\" cy=\"75.5\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"62.0\" cy=\"60.9\" r=\"17.0\" fill=\"#E8604C\"/><circle cx=\"82.0\" cy=\"75.5\" r=\"17.0\" fill=\"#E8604C\"/><circle cx=\"74.4\" cy=\"99.1\" r=\"17.0\" fill=\"#E8604C\"/><circle cx=\"49.6\" cy=\"99.1\" r=\"17.0\" fill=\"#E8604C\"/><circle cx=\"42.0\" cy=\"75.5\" r=\"17.0\" fill=\"#E8604C\"/></g><circle cx=\"62\" cy=\"82\" r=\"12.24\" fill=\"#3D405B\"/><circle cx=\"62\" cy=\"82\" r=\"7.74\" fill=\"#F2CC8F\"/><path d=\"M140,99.0 L140,180\" stroke=\"#3D405B\" stroke-width=\"15.38\" stroke-linecap=\"round\"/><path d=\"M140,99.0 L140,180\" stroke=\"#73A580\" stroke-width=\"10.88\" stroke-linecap=\"round\"/><g><path d=\"M140,145.7 Q170.6,120.19999999999999 184.2,133.79999999999998 Q167.2,157.6 140,145.7 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M140,145.7 Q170.6,120.19999999999999 184.2,133.79999999999998 Q167.2,157.6 140,145.7 Z\" fill=\"#73A580\"/></g><g><circle cx=\"140.0\" cy=\"60.9\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"160.0\" cy=\"75.5\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"152.4\" cy=\"99.1\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"127.6\" cy=\"99.1\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"120.0\" cy=\"75.5\" r=\"17.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"140.0\" cy=\"60.9\" r=\"17.0\" fill=\"#FFFFFF\"/><circle cx=\"160.0\" cy=\"75.5\" r=\"17.0\" fill=\"#FFFFFF\"/><circle cx=\"152.4\" cy=\"99.1\" r=\"17.0\" fill=\"#FFFFFF\"/><circle cx=\"127.6\" cy=\"99.1\" r=\"17.0\" fill=\"#FFFFFF\"/><circle cx=\"120.0\" cy=\"75.5\" r=\"17.0\" fill=\"#FFFFFF\"/></g><circle cx=\"140\" cy=\"82\" r=\"12.24\" fill=\"#3D405B\"/><circle cx=\"140\" cy=\"82\" r=\"7.74\" fill=\"#F2CC8F\"/></svg>"}, {"kind": "sent", "num": "5", "id": "s5", "simp": "这是什么？", "trad": "這是什麼？", "pinyin": "Zhè shì shénme?", "en": "What is this?", "tint": "#FEF8EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><ellipse cx=\"67.0\" cy=\"94.0\" rx=\"33.0\" ry=\"27.0\" transform=\"rotate(-20 67.0 94.0)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"133.0\" cy=\"94.0\" rx=\"33.0\" ry=\"27.0\" transform=\"rotate(20 133.0 94.0)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"76.0\" cy=\"133.0\" rx=\"21.0\" ry=\"18.0\" transform=\"rotate(25 76.0 133.0)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"124.0\" cy=\"133.0\" rx=\"21.0\" ry=\"18.0\" transform=\"rotate(-25 124.0 133.0)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"67.0\" cy=\"94.0\" rx=\"33.0\" ry=\"27.0\" transform=\"rotate(-20 67.0 94.0)\" fill=\"#F2CC8F\"/><ellipse cx=\"133.0\" cy=\"94.0\" rx=\"33.0\" ry=\"27.0\" transform=\"rotate(20 133.0 94.0)\" fill=\"#F2CC8F\"/><ellipse cx=\"76.0\" cy=\"133.0\" rx=\"21.0\" ry=\"18.0\" transform=\"rotate(25 76.0 133.0)\" fill=\"#E07A5F\"/><ellipse cx=\"124.0\" cy=\"133.0\" rx=\"21.0\" ry=\"18.0\" transform=\"rotate(-25 124.0 133.0)\" fill=\"#E07A5F\"/></g><circle cx=\"64.0\" cy=\"91.0\" r=\"9.0\" fill=\"#E07A5F\" opacity=\".8\"/><circle cx=\"136.0\" cy=\"91.0\" r=\"9.0\" fill=\"#E07A5F\" opacity=\".8\"/><rect x=\"92.5\" y=\"79.0\" width=\"15.0\" height=\"69.0\" rx=\"7.5\" fill=\"#3D405B\"/><path d=\"M100,82.0 Q91.0,61.0 79.0,55.0\" stroke=\"#3D405B\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"79.0\" cy=\"55.0\" r=\"4.800000000000001\" fill=\"#3D405B\"/><path d=\"M100,82.0 Q109.0,61.0 121.0,55.0\" stroke=\"#3D405B\" stroke-width=\"4.5\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"121.0\" cy=\"55.0\" r=\"4.800000000000001\" fill=\"#3D405B\"/><circle cx=\"160\" cy=\"44\" r=\"28\" fill=\"#3D405B\"/><circle cx=\"160\" cy=\"44\" r=\"23.5\" fill=\"#FFFFFF\"/><text x=\"160\" y=\"56\" text-anchor=\"middle\" font-family=\"Poppins,sans-serif\" font-weight=\"700\" font-size=\"34\" fill=\"#3D405B\">?</text></svg>"}, {"kind": "sent", "num": "6", "id": "s6", "simp": "这不是花，是蝴蝶。", "trad": "這不是花，是蝴蝶。", "pinyin": "Zhè bú shì huā, shì húdié.", "en": "This isn't a flower, it's a butterfly.", "tint": "#EBF4EE", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><path d=\"M58,115.0 L58,180\" stroke=\"#3D405B\" stroke-width=\"14.1\" stroke-linecap=\"round\"/><path d=\"M58,115.0 L58,180\" stroke=\"#73A580\" stroke-width=\"9.6\" stroke-linecap=\"round\"/><g><path d=\"M58,152.0 Q85.0,129.5 97.0,141.5 Q82.0,162.5 58,152.0 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M58,152.0 Q85.0,129.5 97.0,141.5 Q82.0,162.5 58,152.0 Z\" fill=\"#73A580\"/></g><g><circle cx=\"58.0\" cy=\"81.4\" r=\"15.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"75.7\" cy=\"94.3\" r=\"15.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"68.9\" cy=\"115.0\" r=\"15.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"47.1\" cy=\"115.0\" r=\"15.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"40.3\" cy=\"94.3\" r=\"15.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"58.0\" cy=\"81.4\" r=\"15.0\" fill=\"#E8604C\"/><circle cx=\"75.7\" cy=\"94.3\" r=\"15.0\" fill=\"#E8604C\"/><circle cx=\"68.9\" cy=\"115.0\" r=\"15.0\" fill=\"#E8604C\"/><circle cx=\"47.1\" cy=\"115.0\" r=\"15.0\" fill=\"#E8604C\"/><circle cx=\"40.3\" cy=\"94.3\" r=\"15.0\" fill=\"#E8604C\"/></g><circle cx=\"58\" cy=\"100\" r=\"10.799999999999999\" fill=\"#3D405B\"/><circle cx=\"58\" cy=\"100\" r=\"6.299999999999999\" fill=\"#F2CC8F\"/><g><ellipse cx=\"124.9\" cy=\"79.4\" rx=\"23.1\" ry=\"18.900000000000002\" transform=\"rotate(-20 124.9 79.4)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"171.1\" cy=\"79.4\" rx=\"23.1\" ry=\"18.900000000000002\" transform=\"rotate(20 171.1 79.4)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"131.2\" cy=\"106.7\" rx=\"14.700000000000001\" ry=\"12.600000000000001\" transform=\"rotate(25 131.2 106.7)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"164.8\" cy=\"106.7\" rx=\"14.700000000000001\" ry=\"12.600000000000001\" transform=\"rotate(-25 164.8 106.7)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"124.9\" cy=\"79.4\" rx=\"23.1\" ry=\"18.900000000000002\" transform=\"rotate(-20 124.9 79.4)\" fill=\"#F2CC8F\"/><ellipse cx=\"171.1\" cy=\"79.4\" rx=\"23.1\" ry=\"18.900000000000002\" transform=\"rotate(20 171.1 79.4)\" fill=\"#F2CC8F\"/><ellipse cx=\"131.2\" cy=\"106.7\" rx=\"14.700000000000001\" ry=\"12.600000000000001\" transform=\"rotate(25 131.2 106.7)\" fill=\"#E07A5F\"/><ellipse cx=\"164.8\" cy=\"106.7\" rx=\"14.700000000000001\" ry=\"12.600000000000001\" transform=\"rotate(-25 164.8 106.7)\" fill=\"#E07A5F\"/></g><circle cx=\"122.8\" cy=\"77.3\" r=\"6.300000000000001\" fill=\"#E07A5F\" opacity=\".8\"/><circle cx=\"173.2\" cy=\"77.3\" r=\"6.300000000000001\" fill=\"#E07A5F\" opacity=\".8\"/><rect x=\"142.75\" y=\"68.9\" width=\"10.5\" height=\"48.300000000000004\" rx=\"5.25\" fill=\"#3D405B\"/><path d=\"M148,71.0 Q141.7,56.3 133.3,52.1\" stroke=\"#3D405B\" stroke-width=\"3.1500000000000004\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"133.3\" cy=\"52.1\" r=\"3.3600000000000003\" fill=\"#3D405B\"/><path d=\"M148,71.0 Q154.3,56.3 162.7,52.1\" stroke=\"#3D405B\" stroke-width=\"3.1500000000000004\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"162.7\" cy=\"52.1\" r=\"3.3600000000000003\" fill=\"#3D405B\"/></svg>"}, {"kind": "sent", "num": "7", "id": "s7", "simp": "小丽说：“蝴蝶真美！”", "trad": "小麗說：“蝴蝶真美！”", "pinyin": "Xiǎolì shuō: \"Húdié zhēn měi!\"", "en": "Xiaoli says, \"The butterfly is really pretty!\"", "tint": "#FDF0EC", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><g><rect x=\"56.339600000000004\" y=\"117.6284\" width=\"9.996\" height=\"18.326\" rx=\"3.9983999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"60.6712\" cy=\"137.9544\" rx=\"7.9967999999999995\" ry=\"3.9983999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"77.6644\" y=\"117.6284\" width=\"9.996\" height=\"18.326\" rx=\"3.9983999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"83.3288\" cy=\"137.9544\" rx=\"7.9967999999999995\" ry=\"3.9983999999999997\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"53.674\" y=\"89.97439999999999\" width=\"27.735772946864124\" height=\"7.9967999999999995\" rx=\"3.9983999999999997\" transform=\"rotate(118.72032679786948 53.674 93.97279999999999)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"90.326\" y=\"89.97439999999999\" width=\"27.735772946864127\" height=\"7.9967999999999995\" rx=\"3.9983999999999997\" transform=\"rotate(61.2796732021305 90.326 93.97279999999999)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"40.346000000000004\" cy=\"118.29639999999999\" r=\"5.6644000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"103.654\" cy=\"118.29639999999999\" r=\"5.6644000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M55.34,86.6424 L88.66,86.6424 L100.322,121.6284 L43.678,121.6284 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><rect x=\"56.339600000000004\" y=\"117.6284\" width=\"9.996\" height=\"18.326\" rx=\"3.9983999999999997\" fill=\"#FDE3CF\"/><ellipse cx=\"60.6712\" cy=\"137.9544\" rx=\"7.9967999999999995\" ry=\"3.9983999999999997\" fill=\"#6D718C\"/><rect x=\"77.6644\" y=\"117.6284\" width=\"9.996\" height=\"18.326\" rx=\"3.9983999999999997\" fill=\"#FDE3CF\"/><ellipse cx=\"83.3288\" cy=\"137.9544\" rx=\"7.9967999999999995\" ry=\"3.9983999999999997\" fill=\"#6D718C\"/><rect x=\"53.674\" y=\"89.97439999999999\" width=\"27.735772946864124\" height=\"7.9967999999999995\" rx=\"3.9983999999999997\" transform=\"rotate(118.72032679786948 53.674 93.97279999999999)\" fill=\"#E07A5F\"/><rect x=\"90.326\" y=\"89.97439999999999\" width=\"27.735772946864127\" height=\"7.9967999999999995\" rx=\"3.9983999999999997\" transform=\"rotate(61.2796732021305 90.326 93.97279999999999)\" fill=\"#E07A5F\"/><circle cx=\"40.346000000000004\" cy=\"118.29639999999999\" r=\"5.6644000000000005\" fill=\"#FDE3CF\"/><circle cx=\"103.654\" cy=\"118.29639999999999\" r=\"5.6644000000000005\" fill=\"#FDE3CF\"/><path d=\"M55.34,86.6424 L88.66,86.6424 L100.322,121.6284 L43.678,121.6284 Z\" fill=\"#E07A5F\"/></g><g><ellipse cx=\"37.013999999999996\" cy=\"64.318\" rx=\"9.996\" ry=\"13.994399999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"106.986\" cy=\"64.318\" rx=\"9.996\" ry=\"13.994399999999999\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"40.346000000000004\" cy=\"65.984\" r=\"5.6644000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"103.654\" cy=\"65.984\" r=\"5.6644000000000005\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"72\" cy=\"59.32\" r=\"33.32\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"37.013999999999996\" cy=\"64.318\" rx=\"9.996\" ry=\"13.994399999999999\" fill=\"#4A3B3B\"/><ellipse cx=\"106.986\" cy=\"64.318\" rx=\"9.996\" ry=\"13.994399999999999\" fill=\"#4A3B3B\"/><circle cx=\"40.346000000000004\" cy=\"65.984\" r=\"5.6644000000000005\" fill=\"#FDE3CF\"/><circle cx=\"103.654\" cy=\"65.984\" r=\"5.6644000000000005\" fill=\"#FDE3CF\"/><circle cx=\"72\" cy=\"59.32\" r=\"33.32\" fill=\"#FDE3CF\"/></g><path d=\"M39.3464,60.986 Q38.68,25.333599999999997 72,26.0 Q105.32,25.333599999999997 104.6536,60.986 Q96.99000000000001,47.658 78.664,45.3256 Q72,52.656 67.002,44.326 Q47.01,47.658 39.3464,60.986 Z\" fill=\"#4A3B3B\" stroke=\"#3D405B\" stroke-width=\"4.5\" stroke-linejoin=\"round\"/><circle cx=\"42.012\" cy=\"47.658\" r=\"4.3316\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><circle cx=\"101.988\" cy=\"47.658\" r=\"4.3316\" fill=\"#E07A5F\" stroke=\"#3D405B\" stroke-width=\"3.5\"/><path d=\"M55.0068,64.318 Q59.3384,57.987199999999994 63.67,64.318\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M80.33,64.318 Q84.66159999999999,57.987199999999994 88.99319999999999,64.318\" fill=\"none\" stroke=\"#3D405B\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M64.6696,71.64840000000001 Q72,71.64840000000001 79.3304,71.64840000000001 Q78.664,82.644 72,82.644 Q65.336,82.644 64.6696,71.64840000000001 Z\" fill=\"#C8504A\" stroke=\"#3D405B\" stroke-width=\"3.5\" stroke-linejoin=\"round\"/><path d=\"M68.0016,79.97840000000001 Q72,76.6464 75.9984,79.97840000000001 Q72,82.3108 68.0016,79.97840000000001Z\" fill=\"#F08C84\"/><ellipse cx=\"51.3416\" cy=\"71.3152\" rx=\"4.3316\" ry=\"2.6656\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"92.6584\" cy=\"71.3152\" rx=\"4.3316\" ry=\"2.6656\" fill=\"#F6A9A0\" opacity=\".85\"/><ellipse cx=\"72\" cy=\"68.6496\" rx=\"1.3328\" ry=\"0.9995999999999999\" fill=\"#E8A48C\"/><g transform=\"rotate(15 152 70)\"><g><ellipse cx=\"133.96\" cy=\"60.16\" rx=\"18.04\" ry=\"14.76\" transform=\"rotate(-20 133.96 60.16)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"170.04\" cy=\"60.16\" rx=\"18.04\" ry=\"14.76\" transform=\"rotate(20 170.04 60.16)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"138.88\" cy=\"81.48\" rx=\"11.479999999999999\" ry=\"9.84\" transform=\"rotate(25 138.88 81.48)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"165.12\" cy=\"81.48\" rx=\"11.479999999999999\" ry=\"9.84\" transform=\"rotate(-25 165.12 81.48)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"133.96\" cy=\"60.16\" rx=\"18.04\" ry=\"14.76\" transform=\"rotate(-20 133.96 60.16)\" fill=\"#F2CC8F\"/><ellipse cx=\"170.04\" cy=\"60.16\" rx=\"18.04\" ry=\"14.76\" transform=\"rotate(20 170.04 60.16)\" fill=\"#F2CC8F\"/><ellipse cx=\"138.88\" cy=\"81.48\" rx=\"11.479999999999999\" ry=\"9.84\" transform=\"rotate(25 138.88 81.48)\" fill=\"#E07A5F\"/><ellipse cx=\"165.12\" cy=\"81.48\" rx=\"11.479999999999999\" ry=\"9.84\" transform=\"rotate(-25 165.12 81.48)\" fill=\"#E07A5F\"/></g><circle cx=\"132.32\" cy=\"58.52\" r=\"4.92\" fill=\"#E07A5F\" opacity=\".8\"/><circle cx=\"171.68\" cy=\"58.52\" r=\"4.92\" fill=\"#E07A5F\" opacity=\".8\"/><rect x=\"147.9\" y=\"51.96\" width=\"8.2\" height=\"37.72\" rx=\"4.1\" fill=\"#3D405B\"/><path d=\"M152,53.6 Q147.08,42.120000000000005 140.52,38.84\" stroke=\"#3D405B\" stroke-width=\"2.46\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"140.52\" cy=\"38.84\" r=\"2.624\" fill=\"#3D405B\"/><path d=\"M152,53.6 Q156.92,42.120000000000005 163.48,38.84\" stroke=\"#3D405B\" stroke-width=\"2.46\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"163.48\" cy=\"38.84\" r=\"2.624\" fill=\"#3D405B\"/></g></svg>"}, {"kind": "sent", "num": "8", "id": "s8", "simp": "蝴蝶也在看花。", "trad": "蝴蝶也在看花。", "pinyin": "Húdié yě zài kàn huā.", "en": "The butterfly is looking at the flowers too.", "tint": "#EAF0F8", "svg": "<svg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\" class=\"w-14 h-14\"><path d=\"M100,132.0 L100,192\" stroke=\"#3D405B\" stroke-width=\"17.3\" stroke-linecap=\"round\"/><path d=\"M100,132.0 L100,192\" stroke=\"#73A580\" stroke-width=\"12.8\" stroke-linecap=\"round\"/><g><path d=\"M100,164.0 Q136.0,134.0 152.0,150.0 Q132.0,178.0 100,164.0 Z\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><path d=\"M100,164.0 Q136.0,134.0 152.0,150.0 Q132.0,178.0 100,164.0 Z\" fill=\"#73A580\"/></g><g><circle cx=\"100.0\" cy=\"87.2\" r=\"20.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"123.6\" cy=\"104.3\" r=\"20.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"114.6\" cy=\"132.1\" r=\"20.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"85.4\" cy=\"132.1\" r=\"20.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"76.4\" cy=\"104.3\" r=\"20.0\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><circle cx=\"100.0\" cy=\"87.2\" r=\"20.0\" fill=\"#E8604C\"/><circle cx=\"123.6\" cy=\"104.3\" r=\"20.0\" fill=\"#E8604C\"/><circle cx=\"114.6\" cy=\"132.1\" r=\"20.0\" fill=\"#E8604C\"/><circle cx=\"85.4\" cy=\"132.1\" r=\"20.0\" fill=\"#E8604C\"/><circle cx=\"76.4\" cy=\"104.3\" r=\"20.0\" fill=\"#E8604C\"/></g><circle cx=\"100\" cy=\"112\" r=\"14.399999999999999\" fill=\"#3D405B\"/><circle cx=\"100\" cy=\"112\" r=\"9.899999999999999\" fill=\"#F2CC8F\"/><g transform=\"rotate(20 140 44)\"><g><ellipse cx=\"120.2\" cy=\"33.2\" rx=\"19.8\" ry=\"16.2\" transform=\"rotate(-20 120.2 33.2)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"159.8\" cy=\"33.2\" rx=\"19.8\" ry=\"16.2\" transform=\"rotate(20 159.8 33.2)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"125.6\" cy=\"56.6\" rx=\"12.6\" ry=\"10.8\" transform=\"rotate(25 125.6 56.6)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"154.4\" cy=\"56.6\" rx=\"12.6\" ry=\"10.8\" transform=\"rotate(-25 154.4 56.6)\" fill=\"#3D405B\" stroke=\"#3D405B\" stroke-width=\"9\" stroke-linejoin=\"round\"/><ellipse cx=\"120.2\" cy=\"33.2\" rx=\"19.8\" ry=\"16.2\" transform=\"rotate(-20 120.2 33.2)\" fill=\"#F2CC8F\"/><ellipse cx=\"159.8\" cy=\"33.2\" rx=\"19.8\" ry=\"16.2\" transform=\"rotate(20 159.8 33.2)\" fill=\"#F2CC8F\"/><ellipse cx=\"125.6\" cy=\"56.6\" rx=\"12.6\" ry=\"10.8\" transform=\"rotate(25 125.6 56.6)\" fill=\"#E07A5F\"/><ellipse cx=\"154.4\" cy=\"56.6\" rx=\"12.6\" ry=\"10.8\" transform=\"rotate(-25 154.4 56.6)\" fill=\"#E07A5F\"/></g><circle cx=\"118.4\" cy=\"31.4\" r=\"5.4\" fill=\"#E07A5F\" opacity=\".8\"/><circle cx=\"161.6\" cy=\"31.4\" r=\"5.4\" fill=\"#E07A5F\" opacity=\".8\"/><rect x=\"135.5\" y=\"24.2\" width=\"9.0\" height=\"41.4\" rx=\"4.5\" fill=\"#3D405B\"/><path d=\"M140,26.0 Q134.6,13.399999999999999 127.4,9.799999999999997\" stroke=\"#3D405B\" stroke-width=\"2.7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"127.4\" cy=\"9.799999999999997\" r=\"2.8800000000000003\" fill=\"#3D405B\"/><path d=\"M140,26.0 Q145.4,13.399999999999999 152.6,9.799999999999997\" stroke=\"#3D405B\" stroke-width=\"2.7\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"152.6\" cy=\"9.799999999999997\" r=\"2.8800000000000003\" fill=\"#3D405B\"/></g></svg>"}];
+
+        let currentScript = 'simp';
+        let currentSpeed = 0.92;
+        let isPlayingAll = false;
+        let playAllTimer = null;
+        let currentAudio = null;
+
+        // Detect restricted in-app browsers (WeChat, Instagram, TikTok, FB)
+        function checkInAppBrowser() {
+            const ua = navigator.userAgent || '';
+            if (/MicroMessenger|Instagram|BytedanceWebview|TikTok|FBAN|FBAV/i.test(ua)) {
+                document.getElementById('inapp-tip').classList.remove('hidden');
+            }
+        }
+
+        // Select the most natural Mandarin voice available on the user's phone/computer
+        function pickBestMandarinVoice(langPrefix) {
+            if (!('speechSynthesis' in window)) return null;
+            const voices = window.speechSynthesis.getVoices() || [];
+            if (!voices.length) return null;
+
+            const matching = voices.filter(v =>
+                v.lang && v.lang.toLowerCase().replace('_', '-').startsWith(langPrefix.toLowerCase())
+            );
+            if (!matching.length) return null;
+
+            const preferredNames = ['tingting', 'xiaoxiao', 'meijia', 'google 普通话', 'google 國語', 'sin-ji', 'yaoyao', 'huihui'];
+            for (const keyword of preferredNames) {
+                const found = matching.find(v => v.name.toLowerCase().includes(keyword));
+                if (found) return found;
+            }
+            return matching[0];
+        }
+
+        // Speak a single Mandarin word and highlight its poster card
+        function speakWord(itemId, onFinished) {
+            const item = BODY_ITEMS.find(w => w.id === itemId);
+            if (!item) return;
+
+            const textToSpeak = currentScript === 'simp' ? item.simp : item.trad;
+            const langCode = currentScript === 'simp' ? 'zh-CN' : 'zh-TW';
+
+            // Highlight active card
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const cardEl = document.getElementById(`card-${item.id}`);
+            if (cardEl) {
+                cardEl.classList.add('is-playing');
+                if (isPlayingAll) {
+                    cardEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }
+            }
+
+            const done = () => {
+                if (cardEl) cardEl.classList.remove('is-playing');
+                if (typeof onFinished === 'function') onFinished();
+            };
+
+            // Optional: play your own recording first
+            if (USE_RECORDINGS) {
+                if (currentAudio) { currentAudio.pause(); }
+                currentAudio = new Audio(`audio/${item.id}.mp3`);
+                currentAudio.playbackRate = currentSpeed > 0.75 ? 1 : 0.75;
+                currentAudio.onended = done;
+                currentAudio.onerror = () => speakWithVoice(textToSpeak, langCode, done);
+                currentAudio.play().catch(() => speakWithVoice(textToSpeak, langCode, done));
+                return;
+            }
+            speakWithVoice(textToSpeak, langCode, done);
+        }
+
+        function speakWithVoice(textToSpeak, langCode, done) {
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+                const utterance = new SpeechSynthesisUtterance(textToSpeak);
+                utterance.lang = langCode;
+                utterance.rate = currentSpeed;
+                utterance.pitch = 1.06;
+
+                const bestVoice = pickBestMandarinVoice(langCode);
+                if (bestVoice) {
+                    utterance.voice = bestVoice;
+                }
+
+                utterance.onend = done;
+                utterance.onerror = done;
+
+                window.speechSynthesis.speak(utterance);
+            } else {
+                setTimeout(done, 900);
+            }
+        }
+
+        // Handle user tapping an individual poster card
+        function handleCardTap(itemId) {
+            stopPlayAll();
+            speakWord(itemId);
+        }
+
+        // Play all words sequentially
+        function togglePlayAll() {
+            if (isPlayingAll) {
+                stopPlayAll();
+                return;
+            }
+
+            isPlayingAll = true;
+            const btn = document.getElementById('btn-play-all');
+            btn.textContent = '⏹ Stop';
+            btn.classList.remove('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+            btn.classList.add('bg-[#3D405B]');
+
+            let index = 0;
+            function playNext() {
+                if (!isPlayingAll || index >= BODY_ITEMS.length) {
+                    stopPlayAll();
+                    return;
+                }
+                const currentItem = BODY_ITEMS[index];
+                index++;
+                speakWord(currentItem.id, () => {
+                    if (isPlayingAll) {
+                        playAllTimer = setTimeout(playNext, 550);
+                    }
+                });
+            }
+
+            playNext();
+        }
+
+        function stopPlayAll() {
+            isPlayingAll = false;
+            clearTimeout(playAllTimer);
+            if (currentAudio) { currentAudio.pause(); }
+            if ('speechSynthesis' in window) {
+                window.speechSynthesis.cancel();
+            }
+            document.querySelectorAll('.vocab-card').forEach(el => el.classList.remove('is-playing'));
+            const btn = document.getElementById('btn-play-all');
+            if (btn) {
+                btn.textContent = '▶️ Play All';
+                btn.classList.add('bg-[#E07A5F]', 'hover:bg-[#C86449]');
+                btn.classList.remove('bg-[#3D405B]');
+            }
+        }
+
+        // Switch Simplified / Traditional Chinese
+        function setScript(script) {
+            stopPlayAll();
+            currentScript = script;
+
+            document.getElementById('btn-simp').className = script === 'simp'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-trad').className = script === 'trad'
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#E07A5F] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('poster-title-zh').textContent = '(看花)';
+            renderPosterCards();
+        }
+
+        // Switch Normal / Slow Audio Rate
+        function setSpeed(rate) {
+            currentSpeed = rate;
+            const isNormal = rate > 0.75;
+
+            document.getElementById('btn-normal').className = isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+
+            document.getElementById('btn-slow').className = !isNormal
+                ? 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold bg-white text-[#52826B] shadow-2xs transition cursor-pointer'
+                : 'flex-1 py-1.5 px-1.5 rounded-lg text-[11px] font-extrabold text-[#6D718C] transition cursor-pointer';
+        }
+
+        // Render all Illustrated Poster Cards
+        function renderPosterCards() {
+            const container = document.getElementById('poster-cards-container');
+            container.innerHTML = BODY_ITEMS.map((item, idx) => {
+                const head = idx === 0 ? `<div class="pt-1 text-xs font-black uppercase tracking-wider text-[#52826B]">&#x270F;&#xFE0F; 14 Characters</div>` : (item.id === 's1' ? `<div class="pt-4 text-xs font-black uppercase tracking-wider text-[#52826B]">&#x1F4D6; 8 Sentences &bull; Read &amp; Build</div>` : '');
+                const isSent = item.kind === 'sent';
+                const pic = isSent ? item.svg : `<span class="kai-font text-[34px] text-[#3D405B] leading-none">${currentScript === 'simp' ? item.simp : item.trad}</span>`;
+                const zhChar = currentScript === 'simp' ? item.simp : item.trad;
+                return head + `
+                    <button type="button" id="card-${item.id}" onclick="handleCardTap('${item.id}')"
+                        class="vocab-card w-full bg-white hover:bg-[#FCF2EF]/50 border-2 border-[#E6DFD3] rounded-2xl p-2.5 sm:p-3 flex items-center justify-between gap-3 text-left shadow-2xs cursor-pointer">
+
+                        <!-- Left: Number Pill + Round Pastel Illustration -->
+                        <div class="relative w-16 h-16 shrink-0 flex items-center justify-center rounded-full border border-[#E6DFD3]" style="background-color: ${item.tint};">
+                            ${pic}
+                            <span class="absolute -top-1 -left-1 w-5 h-5 rounded-full bg-[#3D405B] text-white text-[10px] font-black flex items-center justify-center shadow-2xs">
+                                ${item.num}
+                            </span>
+                        </div>
+
+                        <!-- Middle: Chinese Character + Parent Pinyin + English -->
+                        <div class="flex-1 min-w-0">
+                            <div class="kai-font ${isSent ? 'text-[21px] leading-snug' : 'text-3xl sm:text-[34px] leading-none'} font-black text-[#3D405B]">
+                                ${zhChar}
+                            </div>
+                            <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs sm:text-[13px] font-extrabold">
+                                ${isSent ? `<span class="text-[#E07A5F] w-full">${item.pinyin}</span><span class="text-[#6D718C] w-full font-bold">${item.en}</span>` : `<span class="text-[#E07A5F]">${item.pinyin}</span><span class="text-[#D8CFC0]">•</span><span class="text-[#6D718C]">${item.en}</span>`}
+                            </div>
+                        </div>
+
+                        <!-- Right: Tactile Listen Pill with Animated Soundwaves -->
+                        <div class="shrink-0 flex items-center gap-1.5 px-3 py-2 rounded-xl font-extrabold text-xs text-[#3D405B] border border-[#E6DFD3]"
+                            style="background-color: ${item.tint};">
+                            <span>🔊</span>
+                            <div class="flex items-center gap-0.5 h-4 text-[#E07A5F]" aria-hidden="true">
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                                <span class="eq-bar"></span>
+                            </div>
+                        </div>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        // Preload speech voices on mobile/desktop
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = () => {
+                window.speechSynthesis.getVoices();
+            };
+        }
+
+        // Basic anti-copy & right-click protection
+        document.addEventListener('contextmenu', e => e.preventDefault());
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['c', 'u', 's'].includes(e.key.toLowerCase())) {
+                e.preventDefault();
+            }
+        });
+
+        checkInAppBrowser();
+        renderPosterCards();
+    </script>
+</body>
+</html>
